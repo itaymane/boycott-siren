@@ -2106,7 +2106,7 @@
 
             <!-- CTA button -->
             <div class="hero-cta">
-                <a href="https://chromewebstore.google.com/detail/artsiren/kpcaekjcohndlkipojidkfafaefblhhi" target="_blank" rel="noopener noreferrer" onclick="if(window.innerWidth<=640){event.preventDefault();installPWA();return false;}if(window.gtag)gtag('event','install_click',{button_location:'hero'});" class="hero-cta-btn">
+                <a href="https://chromewebstore.google.com/detail/artsiren/kpcaekjcohndlkipojidkfafaefblhhi" target="_blank" rel="noopener noreferrer" onclick="if(window.innerWidth<=640){event.preventDefault();installPWA('hero');return false;}if(window.gtag)gtag('event','install_click',{button_location:'hero'});" class="hero-cta-btn">
                     <img src="https://media.base44.com/images/public/6a3256d03c8df239cec9d212/792cde80b_Group44.png" alt="" class="hero-cta-icon">
                     <span class="cta-desktop">Add to Chrome</span>
                     <span class="cta-mobile">Get the App</span>
@@ -3180,10 +3180,12 @@
             if (_pBtn) _pBtn.style.display = 'inline-block';
         });
 
-        function installPWA() {
+        function installPWA(loc) {
+            if (window.gtag) gtag('event', 'pwa_install_click', {button_location: loc || 'other', method: _pwaPrompt ? 'prompt' : 'manual_instructions'});
             if (_pwaPrompt) {
                 _pwaPrompt.prompt();
                 _pwaPrompt.userChoice.then(r => {
+                    if (window.gtag) gtag('event', 'pwa_install_' + (r.outcome === 'accepted' ? 'accepted' : 'dismissed'), {button_location: loc || 'other'});
                     if (r.outcome === 'accepted') {
                         document.getElementById('pwa-install-btn').style.display = 'none';
                     }
@@ -3590,7 +3592,7 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             <span>Contact</span>
         </a>
-        <button id="mob-install-btn" class="mob-nav-item" onclick="installPWA()" style="border:none;background:none;cursor:pointer;padding:0;">
+        <button id="mob-install-btn" class="mob-nav-item" onclick="installPWA('bottom_nav')" style="border:none;background:none;cursor:pointer;padding:0;">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Get App</span>
         </button>
