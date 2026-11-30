@@ -1,0 +1,120 @@
+[
+ {
+  "id": 2,
+  "name": "Dua Lipa",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Dua_Lipa-69798_%28cropped%29.jpg/330px-Dua_Lipa-69798_%28cropped%29.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Dua Lipa has called Israel's military campaign in Gaza a 'genocide', shared the #AllEyesOnRafah image (May 2024), and shelved a music video deemed insensitive amid the war (December 2023). She has not signed a boycott pledge, refused to perform in Israel, or removed her music from Israel (as of November 2026).",
+  "sources": [
+   {
+    "name": "Deadline",
+    "url": "https://deadline.com/2023/12/dua-lipa-pulls-music-video-insensitive-israel-gaza-conflict-1235683400/"
+   },
+   {
+    "name": "Newsweek",
+    "url": "https://www.newsweek.com/dua-lipa-israel-palestinians-hamas-conflict-rolling-stone-interview-1861402"
+   },
+   {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/culture/2024/05/29/dua-lipa-shares-support-for-alleyesonrafah-what-does-it-mean"
+   },
+   {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/singer-dua-lipa-slams-ugly-campaign-criticizing-her-for-pro-palestinian-stance/"
+   }
+  ]
+ },
+ {
+  "id": 269,
+  "name": "Billie Eilish",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/330px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Billie Eilish has called for a ceasefire in Gaza and criticized Israeli military actions: she wore an 'Artists for Ceasefire' pin at the 2024 Oscars, called the plan to forcibly relocate Palestinians from Rafah 'horrifying' (July 2025), and appeared in the 'Together for Palestine' video calling for a ceasefire (September 2025). She has not signed a boycott pledge, refused to perform in Israel, or removed her music from Israel (as of November 2026).",
+  "sources": [
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2024/awards/news/oscars-protest-ceasefire-pins-red-carpet-1235927210/"
+   },
+   {
+    "name": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/billie-eilish-condemns-israel-plan-relocate-palestinians-1236017115/"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/watch-billie-eilish-cillian-murphy-steve-coogan-joaquin-phoenix-share-message-for-together-for-palestine-call-for-a-ceasefire-stop-the-killing-3893216"
+   }
+  ]
+ },
+ {
+  "id": 271,
+  "name": "SZA",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg/330px-KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "SZA shouted 'Free Palestine' on stage while holding a Palestinian flag during her 2024 SOS tour. She has not signed a boycott pledge, refused to perform in Israel, or removed her music from Israel (as of November 2026).",
+  "sources": [
+   {
+    "name": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/sza-shouts-free-palestine-australia-sos-concert-1235658740/"
+   },
+   {
+    "name": "Cosmopolitan ME",
+    "url": "https://www.cosmopolitanme.com/celebs/sza-chants-free-palestine-paris"
+   }
+  ]
+ },
+ {
+  "id": 283,
+  "name": "Green Day",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/GreenDay_Isle_of_Wight_Montage.jpg/330px-GreenDay_Isle_of_Wight_Montage.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Green Day frontman Billie Joe Armstrong changed lyrics of 'Jesus of Suburbia' to reference Palestinian suffering (Corona Capital, November 2024; Coachella, April 2025) and carried a Palestinian flag on stage in Malaysia (February 2025). The band has not signed a boycott pledge, refused to perform in Israel, or removed its music from Israel (as of November 2026).",
+  "sources": [
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2025/music/news/green-day-israel-palestine-coachella-headlining-performance-1236368327/"
+   },
+   {
+    "name": "HuffPost",
+    "url": "https://www.huffpost.com/entry/green-day-coachella-palestine_n_67fd0e8ee4b0afe00ba95f9b"
+   },
+   {
+    "name": "Algemeiner",
+    "url": "https://www.algemeiner.com/2025/02/21/green-day-frontman-billie-joe-armstrong-carries-palestinian-flag-malaysia-concert/"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/green-day-alter-jesus-of-suburbia-lyric-to-reference-palestine-during-coachella-2025-headline-performance-3854418"
+   }
+  ]
+ },
+ {
+  "id": 355,
+  "name": "Hozier",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Hozier_2015_01_%28cropped%29.jpg/330px-Hozier_2015_01_%28cropped%29.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Hozier has called Israel's actions in Gaza a 'genocide' at 2024 concerts, called for a ceasefire at Lollapalooza 2024, and appeared at Macklemore's 'Free Palestine' concert in Dublin (October 2026). He has not signed a boycott pledge, refused to perform in Israel, or removed his music from Israel (as of November 2026).",
+  "sources": [
+   {
+    "name": "AV Club",
+    "url": "https://www.avclub.com/hozier-concert-end-genocide-palestine-too-sweet-1851520881"
+   },
+   {
+    "name": "The Mirror",
+    "url": "https://www.mirror.co.uk/3am/celebrity-news/hozier-calls-end-genocide-palestine-33389097"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/watch-hozier-give-unreleased-song-nobodys-soldier-its-live-debut-and-call-for-a-ceasefire-in-gaza-at-lollapalooza-2024-3780259"
+   },
+   {
+    "name": "RTÉ",
+    "url": "https://www.rte.ie/entertainment/2026/1026/1596857-macklemores-free-palestine-gig-in-dublin-tonight/"
+   }
+  ]
+ }
+]

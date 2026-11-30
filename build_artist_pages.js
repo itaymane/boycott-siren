@@ -37,7 +37,11 @@ const indexPath = path.join(ROOT, 'index.html');
 let indexHtml = fs.readFileSync(indexPath, 'utf8');
 const dbMatch = indexHtml.match(/const ARTISTS_DATABASE\s*=\s*(\[[\s\S]*?\n\s*\]);/);
 if (!dbMatch) throw new Error('ARTISTS_DATABASE not found in index.html');
-const DB = new Function('return ' + dbMatch[1])();
+const SITE_DB = new Function('return ' + dbMatch[1])();
+// Artists reviewed and found NOT to have boycotted (no pledge, no refusal to perform, no catalogue removal).
+// They get a truthful page answering the search, but are not in the site grid or the extension.
+const NO_BOYCOTT = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'artists_no_boycott.json'), 'utf8')); } catch (e) { return []; } })();
+const DB = SITE_DB.concat(NO_BOYCOTT);
 
 const policy = JSON.parse(fs.readFileSync(path.join(ROOT, 'source_policy.json'), 'utf8'));
 const APPROVED = policy.approvedDomains;
@@ -58,6 +62,11 @@ function slugify(name) {
 }
 
 function stanceInfo(a) {
+  if (a.stance === 'NO_BOYCOTT') return {
+    key: 'none', label: 'No Boycott on Record',
+    answer: 'No.', question: `Does ${a.name} boycott Israel?`,
+    summary: `${a.name} has made public statements about Israel and Gaza, but our review of mainstream reporting found no boycott: no boycott pledge, no refusal to perform in Israel, and no removal of their work from Israel.`
+  };
   if (a.stance === 'WELCOMES_ALL') return {
     key: 'welcomes', label: 'Welcomes All',
     answer: 'No.', question: `Does ${a.name} boycott Israel?`,
@@ -71,7 +80,7 @@ function stanceInfo(a) {
   return {
     key: 'boycott', label: 'Cultural Boycott',
     answer: 'Yes.', question: `Does ${a.name} boycott Israel?`,
-    summary: `${a.name} has publicly supported a cultural boycott of Israel or taken a public stance against Israeli policy, according to the public record below.`
+    summary: `${a.name} has publicly taken part in a cultural boycott of Israel — signing a boycott pledge, refusing to perform there, or removing their work from Israel — according to the public record below.`
   };
 }
 
@@ -98,7 +107,8 @@ const CAT_LABEL = { musician: 'Musician', actor: 'Actor', director: 'Director', 
 const catLabel = c => CAT_LABEL[c] || (c ? c[0].toUpperCase() + c.slice(1) : 'Artist');
 
 function metaDescription(a, st) {
-  const lead = st.key === 'welcomes' ? `${a.name}: performs in Israel / opposes the boycott. `
+  const lead = st.key === 'none' ? `${a.name}: no boycott of Israel on record. `
+    : st.key === 'welcomes' ? `${a.name}: performs in Israel / opposes the boycott. `
     : st.key === 'unclear' ? `${a.name}: stance on Israel unclear. `
     : `${a.name}: supports the cultural boycott of Israel. `;
   let d = lead + a.statement;
@@ -182,6 +192,7 @@ h1{font-size:1.75rem;line-height:1.2;letter-spacing:-.01em}
 .badge.boycott{color:var(--boycott);background:var(--boycott-bg)}
 .badge.welcomes{color:var(--welcomes);background:var(--welcomes-bg)}
 .badge.unclear{color:var(--unclear);background:var(--unclear-bg)}
+.badge.none{color:var(--unclear);background:var(--unclear-bg)}
 h2{font-size:1.15rem;margin:1.6rem 0 .6rem}
 .answer{font-size:1rem}
 .answer strong{font-weight:700}
@@ -404,7 +415,8 @@ function directoryPage() {
   const groups = [
     ['Cultural Boycott', qualifying.filter(a => stanceInfo(a).key === 'boycott')],
     ['Stance Unclear', qualifying.filter(a => stanceInfo(a).key === 'unclear')],
-    ['Welcomes All', qualifying.filter(a => stanceInfo(a).key === 'welcomes')]
+    ['Welcomes All', qualifying.filter(a => stanceInfo(a).key === 'welcomes')],
+    ['No Boycott on Record', qualifying.filter(a => stanceInfo(a).key === 'none')]
   ];
   const title = `All Artists: Israel Boycott Stances with Sources | ArtSiren`;
   const description = `Browse ${qualifying.length} artists, musicians, actors and writers and their documented stance on the cultural boycott of Israel, each with links to news sources.`;
@@ -437,12 +449,14 @@ const HE_OUT = path.join(ROOT, 'he', 'artist');
 const CAT_HE = { musician: 'מוזיקה', actor: 'משחק', director: 'בימוי', writer: 'ספרות', author: 'ספרות', comedian: 'קומדיה' };
 function stanceHe(a) {
   const k = stanceInfo(a).key;
+  if (k === 'none') return { key: k, label: 'לא נמצא חרם',
+    summary: 'יש התבטאויות פומביות בנושא ישראל ועזה, אך בבדיקת הדיווחים בתקשורת המרכזית לא נמצא חרם: לא חתימה על התחייבות לחרם, לא סירוב להופיע בישראל ולא הסרת יצירות מישראל.' };
   if (k === 'welcomes') return { key: k, label: 'מקבל/ת את כולם',
     summary: 'לפי המקורות שלהלן, יש תיעוד פומבי של הופעה בישראל או של התנגדות לחרם התרבותי עליה.' };
   if (k === 'unclear') return { key: k, label: 'עמדה לא ברורה',
     summary: 'יש התבטאויות פומביות בנושא ישראל והפלסטינים, אך אין תיעוד של התחייבות ברורה לחרם.' };
   return { key: k, label: 'חרם תרבותי',
-    summary: 'לפי המקורות שלהלן, יש תיעוד פומבי של תמיכה בחרם תרבותי על ישראל או של עמדה פומבית נגד מדיניות ישראל.' };
+    summary: 'לפי המקורות שלהלן, יש תיעוד פומבי של השתתפות בחרם תרבותי על ישראל: חתימה על התחייבות לחרם, סירוב להופיע בה או הסרת יצירות מישראל.' };
 }
 const heName = a => (HE[a.id] && HE[a.id].name_he) || a.name;
 
@@ -521,7 +535,7 @@ ${rel}
 
 function heDirectoryPage() {
   const list = qualifying.filter(a => heReady.has(a.id));
-  const groups = [['חרם תרבותי', 'boycott'], ['עמדה לא ברורה', 'unclear'], ['מקבלים את כולם', 'welcomes']]
+  const groups = [['חרם תרבותי', 'boycott'], ['עמדה לא ברורה', 'unclear'], ['מקבלים את כולם', 'welcomes'], ['לא נמצא חרם', 'none']]
     .map(([label, key]) => [label, list.filter(a => stanceInfo(a).key === key)]);
   const title = 'כל האמנים: עמדות לגבי החרם התרבותי על ישראל, עם מקורות | ArtSiren';
   const description = `${list.length} מוזיקאים, שחקנים, במאים וסופרים והעמדה המתועדת שלהם לגבי החרם התרבותי על ישראל, עם קישורים למקורות חדשותיים.`;
@@ -659,7 +673,7 @@ const nWel = qualifying.filter(a => stanceInfo(a).key === 'welcomes').length;
 const outletNames = 'Times of Israel, Haaretz, Jerusalem Post, Ynet, BBC, NPR, Reuters, AP, The Guardian, Rolling Stone, Billboard, Variety, NME, Deadline, The Hollywood Reporter, CNN, NBC News, JTA, Al Jazeera, Euronews and others';
 const llms = `# ArtSiren
 
-> ArtSiren is a database of musicians, actors, directors and writers and their publicly documented stance on the cultural boycott of Israel. Every entry links to the news reporting it is based on. The database has ${DB.length} artists; ${qualifying.length} of them have at least ${MIN} sources from established news outlets and a dedicated profile page.
+> ArtSiren is a database of musicians, actors, directors and writers and their publicly documented stance on the cultural boycott of Israel. Every entry links to the news reporting it is based on. The database has ${SITE_DB.length} artists; ${qualifying.length} of them have at least ${MIN} sources from established news outlets and a dedicated profile page.
 
 ArtSiren also offers a free Chrome extension that shows an artist's stance on ticketing and streaming sites.
 
@@ -675,7 +689,7 @@ When citing ArtSiren, please link to the artist's profile page and, where possib
 ## Main pages
 - [All artist profiles](${SITE}/artist/): directory of every artist with a profile page, grouped by stance
 - [Recent updates](${SITE}/updates/): artists added, updated or removed, by date ([RSS](${SITE}/updates/feed.xml))
-- [Search the database](${SITE}/): home page with search across all ${DB.length} artists
+- [Search the database](${SITE}/): home page with search across all ${SITE_DB.length} artists
 - [How we verify sources](${SITE}/sources): sourcing methodology
 - [How it works](${SITE}/how-it-works): how the database and extension work
 - [About](${SITE}/about)

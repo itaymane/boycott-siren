@@ -14,11 +14,11 @@
   "2": {
    "name": "Dua Lipa",
    "slug": "dua-lipa",
-   "hash": "72042c1a7925",
-   "modified": "2026-11-26",
+   "hash": "c86b3307b6f3",
+   "modified": "2026-11-30",
    "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "e161fb2e4b8c",
+    "stance": "ef0ce12f3ae8",
+    "statement": "7fee28e85c5f",
     "sources": "80b5e22c68bc"
    }
   },
@@ -86,17 +86,6 @@
     "stance": "9a620137572c",
     "statement": "2161c09614bf",
     "sources": "8b81e16642df"
-   }
-  },
-  "10": {
-   "name": "Charlotte Church",
-   "slug": "charlotte-church",
-   "hash": "eaf12958f666",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "553e2a793091",
-    "sources": "f3a8676465f4"
    }
   },
   "12": {
@@ -245,12 +234,12 @@
   "25": {
    "name": "Kneecap",
    "slug": "kneecap",
-   "hash": "a6e025b2bab7",
-   "modified": "2026-11-26",
+   "hash": "aff7506332eb",
+   "modified": "2026-11-30",
    "f": {
     "stance": "9a620137572c",
-    "statement": "80f84fa3317a",
-    "sources": "d9ee65d96a34"
+    "statement": "d22b4764e3f6",
+    "sources": "147399faf455"
    }
   },
   "26": {
@@ -913,17 +902,6 @@
     "sources": "ea0da28905b1"
    }
   },
-  "86": {
-   "name": "Penélope Cruz",
-   "slug": "penelope-cruz",
-   "hash": "da48683f1601",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "cad04524d671",
-    "sources": "14a23befc962"
-   }
-  },
   "87": {
    "name": "John Cusack",
    "slug": null,
@@ -1125,11 +1103,11 @@
   "110": {
    "name": "Serj Tankian",
    "slug": "serj-tankian",
-   "hash": "f62e2eb5a3f4",
-   "modified": "2026-11-26",
+   "hash": "180e4ca7cb89",
+   "modified": "2026-11-30",
    "f": {
     "stance": "9a620137572c",
-    "statement": "e490cedaee6e",
+    "statement": "98433d910742",
     "sources": "7e5dfcccd05e"
    }
   },
@@ -1235,11 +1213,11 @@
   "124": {
    "name": "Run the Jewels",
    "slug": "run-the-jewels",
-   "hash": "0a70e3bf9e69",
-   "modified": "2026-11-26",
+   "hash": "3b79d5e8d494",
+   "modified": "2026-11-30",
    "f": {
     "stance": "9a620137572c",
-    "statement": "31925f4b70be",
+    "statement": "649262566d6e",
     "sources": "fd23622a784b"
    }
   },
@@ -1483,17 +1461,6 @@
     "stance": "9a620137572c",
     "statement": "921939c9c3b1",
     "sources": "5bab98d8872d"
-   }
-  },
-  "164": {
-   "name": "Broken Social Scene",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "d25154e3843b",
-    "sources": "0ca39c2708ef"
    }
   },
   "165": {
@@ -2145,25 +2112,14 @@
     "sources": "88e4dc342551"
    }
   },
-  "268": {
-   "name": "Dave Matthews Band",
-   "slug": "dave-matthews-band",
-   "hash": "1095e518cf80",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "0e849241bd5a",
-    "sources": "5731061e0244"
-   }
-  },
   "269": {
    "name": "Billie Eilish",
    "slug": "billie-eilish",
-   "hash": "a53d37ae59c2",
-   "modified": "2026-11-26",
+   "hash": "3452b433d28e",
+   "modified": "2026-11-30",
    "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "b46f86ef71d3",
+    "stance": "ef0ce12f3ae8",
+    "statement": "7ca9c3d4b2f5",
     "sources": "b352f6de26aa"
    }
   },
@@ -2184,8 +2140,8 @@
    "hash": null,
    "modified": null,
    "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "b6c0dfb447d9",
+    "stance": "ef0ce12f3ae8",
+    "statement": "4e618f4a5ad5",
     "sources": "75b0c241c383"
    }
   },
@@ -2247,11 +2203,11 @@
   "283": {
    "name": "Green Day",
    "slug": "green-day",
-   "hash": "0bd51ffe7668",
-   "modified": "2026-11-26",
+   "hash": "59b3e2f06d72",
+   "modified": "2026-11-30",
    "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "b35640291c38",
+    "stance": "ef0ce12f3ae8",
+    "statement": "e3fc153d734c",
     "sources": "f6660943096d"
    }
   },
@@ -2816,17 +2772,6 @@
     "sources": "5363f61d0134"
    }
   },
-  "342": {
-   "name": "Damon Albarn",
-   "slug": "damon-albarn",
-   "hash": "ba3a130e7a24",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "c1ec74b45575",
-    "sources": "9d6fe837ecad"
-   }
-  },
   "343": {
    "name": "Michael Douglas",
    "slug": null,
@@ -2926,25 +2871,14 @@
     "sources": "d798688c83fe"
    }
   },
-  "354": {
-   "name": "Bob Vylan",
-   "slug": "bob-vylan",
-   "hash": "76088ea282c2",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "86a4e810a97d",
-    "sources": "42457b4f9c96"
-   }
-  },
   "355": {
    "name": "Hozier",
    "slug": "hozier",
-   "hash": "1d056f894376",
-   "modified": "2026-11-26",
+   "hash": "b22597c361f6",
+   "modified": "2026-11-30",
    "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "bc3f94f784bc",
+    "stance": "ef0ce12f3ae8",
+    "statement": "97ca1b98f80c",
     "sources": "d6450deb9a14"
    }
   },
@@ -3094,12 +3028,12 @@
   "369": {
    "name": "Melissa Barrera",
    "slug": "melissa-barrera",
-   "hash": "77f8c841d8da",
-   "modified": "2026-11-26",
+   "hash": "3d72c4c492ea",
+   "modified": "2026-11-30",
    "f": {
     "stance": "9a620137572c",
-    "statement": "eec8051d317d",
-    "sources": "d83caf86bb68"
+    "statement": "9bd45b61db04",
+    "sources": "77c5bafb38e9"
    }
   },
   "370": {
@@ -3223,17 +3157,6 @@
     "sources": "35ee785a609e"
    }
   },
-  "384": {
-   "name": "Eric Clapton",
-   "slug": "eric-clapton",
-   "hash": "36e319d871a9",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "1380dce36f31",
-    "sources": "f61f10ed064d"
-   }
-  },
   "385": {
    "name": "U2",
    "slug": "u2",
@@ -3243,28 +3166,6 @@
     "stance": "35f0a4e79258",
     "statement": "d183232622f7",
     "sources": "1159b07c47ff"
-   }
-  },
-  "386": {
-   "name": "Finneas",
-   "slug": "finneas",
-   "hash": "2a18e4bac7d3",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "e5c05a2e1c9d",
-    "sources": "0f925e8a3700"
-   }
-  },
-  "387": {
-   "name": "Beoga",
-   "slug": "beoga",
-   "hash": "8d2335b2d952",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "45a3f28a8291",
-    "sources": "5dd0e58bfa78"
    }
   },
   "388": {

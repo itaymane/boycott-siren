@@ -1,5 +1,147 @@
 [
  {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 387,
+  "name": "Beoga"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 269,
+  "name": "Billie Eilish",
+  "changes": [
+   "stance",
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 354,
+  "name": "Bob Vylan"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 164,
+  "name": "Broken Social Scene"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 10,
+  "name": "Charlotte Church"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 342,
+  "name": "Damon Albarn"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 268,
+  "name": "Dave Matthews Band"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 2,
+  "name": "Dua Lipa",
+  "changes": [
+   "stance",
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 384,
+  "name": "Eric Clapton"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 386,
+  "name": "Finneas"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 283,
+  "name": "Green Day",
+  "changes": [
+   "stance",
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 355,
+  "name": "Hozier",
+  "changes": [
+   "stance",
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 25,
+  "name": "Kneecap",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 369,
+  "name": "Melissa Barrera",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "removed",
+  "id": 86,
+  "name": "Penélope Cruz"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 124,
+  "name": "Run the Jewels",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 110,
+  "name": "Serj Tankian",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "updated",
+  "id": 271,
+  "name": "SZA",
+  "changes": [
+   "stance",
+   "statement"
+  ]
+ },
+ {
   "date": "2026-11-27",
   "type": "updated",
   "id": 389,

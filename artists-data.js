@@ -13,14 +13,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Dua Lipa",
-    level: "HIGH",
-    statement: "Called the region's military campaign in Gaza 'a genocide'; shelved a music video deemed insensitive amid the conflict; shared the viral #AllEyesOnRafah image; signed an open letter to the UK Prime Minister calling for an end to UK complicity in the regioni actions",
-
-    sources: `<a href="https://deadline.com/2023/12/dua-lipa-pulls-music-video-insensitive-israel-gaza-conflict-1235683400/">Deadline</a> | <a href="https://www.newsweek.com/dua-lipa-israel-palestinians-hamas-conflict-rolling-stone-interview-1861402">Newsweek</a> | <a href="https://www.euronews.com/culture/2024/05/29/dua-lipa-shares-support-for-alleyesonrafah-what-does-it-mean">Euronews</a> | <a href="https://www.timesofisrael.com/singer-dua-lipa-slams-ugly-campaign-criticizing-her-for-pro-palestinian-stance/">Times of Israel</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Patti Smith",
     level: "CRITICAL",
     statement: "Supports cultural boycott, declined to perform in the region",
@@ -66,14 +58,6 @@ const artistsData = [
     statement: "Supports the cultural boycott",
 
     sources: `<a href="https://www.timesofisrael.com/peter-gabriel-pro-gaza-not-anti-israel/">Times of Israel</a> | <a href="https://www.rollingstone.com/music/music-news/rage-against-the-machine-serj-tankian-roger-waters-sign-open-letter-artists-boycott-israel-1175281/">Rolling Stone</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Charlotte Church",
-    level: "HIGH",
-    statement: "Repeatedly used the chant 'From the River to the Sea, Palestine will be free' at her shows and publicly defended doing so; stated her family received threats over her support for Gaza; among the most outspoken British artists condemning military actions",
-
-    sources: `<a href="https://www.nme.com/news/music/charlotte-church-defends-use-of-pro-palestinian-river-to-the-sea-chant-at-show-3593172">NME</a> | <a href="https://www.nme.com/news/music/charlotte-church-says-her-family-have-been-threatened-by-some-pretty-scary-people-over-support-of-gaza-3600203">NME (threats)</a> | <a href="https://www.jpost.com/diaspora/antisemitism/article-791953">Jerusalem Post</a>`
   },
   {
     stance: 'boycott',
@@ -183,9 +167,9 @@ const artistsData = [
     stance: 'boycott',
     name: "Kneecap",
     level: "CRITICAL",
-    statement: "Irish-language rap trio who have been among the most vocal artists condemning the region; performed wearing Palestinian keffiyehs; made statements calling regional actions genocide; faced pressure from British government over their pro-Palestinian stance",
+    statement: "Irish-language rap trio who joined the No Music for Genocide campaign in September 2025, geo-blocking their music from streaming services in the region; have repeatedly called the war in Gaza a genocide.",
 
-    sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a>`
+    sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a> | <a href="https://www.billboard.com/music/music-news/faye-webster-kneecap-remove-music-israel-1236070064/">Billboard</a>`
   },
   {
     stance: 'boycott',
@@ -669,14 +653,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Penélope Cruz",
-    level: "HIGH",
-    statement: "Co-signed a 2014 open letter with Javier Bardem calling the region's military offensive in Gaza 'genocide' and a 'war of occupation and siege'; faced industry backlash but did not retract the letter. After the backlash she clarified that she was aware of the complexity of the conflict.",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a> | <a href="https://www.hollywoodreporter.com/movies/movie-news/penelope-cruz-javier-bardem-denounce-721894/">Hollywood Reporter</a> | <a href="https://www.haaretz.com/israel-news/culture/2014-07-29/ty-article/spanish-stars-blast-israel-on-gaza/0000017f-e560-d97e-a37f-f765c7eb0000">Haaretz</a>`
-  },
-  {
-    stance: 'boycott',
     name: "John Cusack",
     level: "LOW",
     statement: "Signed Artists' Pledge for Palestine, supports cultural boycott. Also signed the October 2024 'Refusing Complicity' letter pledging to boycott regional literary institutions.",
@@ -823,7 +799,7 @@ const artistsData = [
     stance: 'boycott',
     name: "Serj Tankian",
     level: "CRITICAL",
-    statement: "System of a Down vocalist who has explicitly called regional military actions against Palestinians war crimes; signed open letters; called for international sanctions against the region; one of the most vocal rock musicians on the issue",
+    statement: "System of a Down vocalist who signed the May 2021 #MusiciansForPalestine open letter asking artists to refuse to perform at the region's cultural institutions; has called the military actions war crimes and called for sanctions.",
 
     sources: `<a href="https://www.nme.com/news/music/system-of-a-downs-serj-tankian-shares-thoughts-on-boycotts-and-the-israel-and-palestine-war-3764694">NME</a> | <a href="https://www.rollingstone.com/music/music-news/rage-against-the-machine-serj-tankian-roger-waters-sign-open-letter-artists-boycott-israel-1175281/">Rolling Stone</a>`
   },
@@ -903,7 +879,7 @@ const artistsData = [
     stance: 'boycott',
     name: "Run the Jewels",
     level: "CRITICAL",
-    statement: "El-P and Killer Mike have made explicit statements about regional apartheid and Palestinian rights; signed letters calling for ceasefire and accountability for regional engagementi actions",
+    statement: "Signed the May 2021 #MusiciansForPalestine open letter asking artists to refuse to perform at the region's cultural institutions; El-P and Killer Mike have spoken publicly about Palestinian rights.",
 
     sources: `<a href="https://www.rollingstone.com/music/music-news/rage-against-the-machine-serj-tankian-roger-waters-sign-open-letter-artists-boycott-israel-1175281/">Rolling Stone</a> | <a href="https://www.complex.com/music/a/backwoodsaltar/musicians-for-israel-boycott-in-support-of-palestine">Complex</a>`
   },
@@ -1082,14 +1058,6 @@ const artistsData = [
     statement: "Instrumental band, supports BDS",
 
     sources: `<a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Broken Social Scene",
-    level: "HIGH",
-    statement: "Canadian indie collective who signed an open letter opposing the Toronto International Film Festival's 'Tel Aviv spotlight' in 2009, explicitly criticising regional government cultural policy",
-
-    sources: `<a href="https://www.cbc.ca/music/spotify-geoblock-israel-caribou-amine-elisapie-badbadnotgood-1.7648148">CBC Music</a>`
   },
   {
     stance: 'boycott',
@@ -1557,35 +1525,11 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Dave Matthews Band",
-    level: "HIGH",
-    statement: "Frontman Dave Matthews shouted 'Free Palestine' from concert stage (June-July 2024); physically protested at the US Capitol during Netanyahu's address to Congress (July 24, 2024); told Al Jazeera 'I'm ashamed that my tax dollars are going to the brutalizing of an entire people. It's shameful'; called Congress's support for Netanyahu 'disgusting'",
-
-    sources: `<a href="https://www.nme.com/news/music/dave-matthews-ashamed-at-benjamin-netanyahus-visit-to-us-congress-3778344">NME</a> | <a href="https://variety.com/2024/music/news/dave-matthews-netanyahu-protest-disgusted-congress-1236084651/">Variety</a> | <a href="https://www.newsweek.com/dave-matthews-protest-congress-benjamin-netanyahu-1930973">Newsweek</a> | <a href="https://www.billboard.com/culture/politics/dave-matthews-protests-israel-prime-minister-netanyu-us-congress-visit-1235740320/">Billboard</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Billie Eilish",
-    level: "HIGH",
-    statement: "Wore 'Artists for Ceasefire' pin at the Oscars (March 2024); called the region's plan to forcibly relocate Palestinians from Rafah 'horrifying' (July 2025); appeared in 'Together for Palestine' benefit video alongside Finneas, Cillian Murphy, and Joaquin Phoenix — 'Call for a ceasefire, stop the killing' (September 2025)",
-
-    sources: `<a href="https://variety.com/2024/awards/news/oscars-protest-ceasefire-pins-red-carpet-1235927210/">Variety</a> | <a href="https://www.billboard.com/music/music-news/billie-eilish-condemns-israel-plan-relocate-palestinians-1236017115/">Billboard</a> | <a href="https://www.nme.com/news/music/watch-billie-eilish-cillian-murphy-steve-coogan-joaquin-phoenix-share-message-for-together-for-palestine-call-for-a-ceasefire-stop-the-killing-3893216">NME</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Halsey",
     level: "HIGH",
     statement: "Broke public silence in November 2023 to reaffirm 'my stance regarding the liberation of the Palestinian people' and pledged donations to relief organizations; condemned the region's offensive on Rafah (May 2024)",
 
     sources: `<a href="https://www.newsweek.com/halsey-takes-stand-israeli-palestinian-conflict-1843876">Newsweek</a> | <a href="https://www.nme.com/news/music/halsey-regrets-letting-cowardice-stop-her-from-previously-commenting-on-israel-hamas-war-3540265">NME</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "SZA",
-    level: "HIGH",
-    statement: "Shouted 'Free Palestine' while holding a Palestinian flag on stage at Spark Arena, Auckland (April 2024)",
-
-    sources: `<a href="https://www.billboard.com/music/music-news/sza-shouts-free-palestine-australia-sos-concert-1235658740/">Billboard</a>`
   },
   {
     stance: 'boycott',
@@ -1626,22 +1570,6 @@ const artistsData = [
     statement: "Joined No Music for Genocide streaming boycott and signed open letter calling for Eurovision boycott until the region is banned from the competition",
 
     sources: `<a href="https://laist.com/brief/news/more-than-1-000-musicians-are-boycotting-israel-with-no-music-for-genocide">LAIST</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://www.rollingstone.com/music/music-news/clairo-lucy-dacus-no-music-for-genocide-boycott-israel-gaza-1235445251/">Rolling Stone</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Green Day",
-    level: "HIGH",
-    statement: "Billie Joe Armstrong made consistent public pro-Palestine statements: changed lyrics of 'Jesus of Suburbia' to reference Palestinian suffering at Corona Capital (November 2024) and Coachella (April 2025); carried a Palestinian flag onstage in Malaysia (February 2025)",
-
-    sources: `<a href="https://variety.com/2025/music/news/green-day-israel-palestine-coachella-headlining-performance-1236368327/">Variety</a> | <a href="https://www.huffpost.com/entry/green-day-coachella-palestine_n_67fd0e8ee4b0afe00ba95f9b">HuffPost</a> | <a href="https://www.algemeiner.com/2025/02/21/green-day-frontman-billie-joe-armstrong-carries-palestinian-flag-malaysia-concert/">Algemeiner</a> | <a href="https://www.nme.com/news/music/green-day-alter-jesus-of-suburbia-lyric-to-reference-palestine-during-coachella-2025-headline-performance-3854418">NME</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Damon Albarn",
-    level: "HIGH",
-    statement: "Used the word 'genocide' in a Channel 4 News interview (August 2025), stating 'I'm with the Palestinians'; performed with Gorillaz at the Together for Palestine benefit concert at Wembley Arena (September 2025); dedicated a Glastonbury appearance to 'all the children in Palestine' (June 2024)",
-
-    sources: `<a href="https://www.nme.com/news/music/damon-albarn-on-the-genocide-in-gaza-we-cannot-deny-the-palestinians-their-existence-3883749">NME</a> | <a href="https://www.nme.com/news/music/watch-damon-albarn-and-gorillaz-performance-at-together-for-palestine-3893405">NME</a> | <a href="https://www.nme.com/news/music/damon-albarn-speaks-on-palestine-at-glastonbury-importance-of-voting-in-uk-general-election-next-week-3769928">NME</a> | <a href="https://stereogum.com/2318717/damon-albarn-talks-gaza-genocide-new-gorillaz-music/news">Stereogum</a>`
   },
   {
     stance: 'boycott',
@@ -1714,22 +1642,6 @@ const artistsData = [
     statement: "Signed No Music for Genocide (September 2025), geo-blocking music from regional streaming services; New Jersey indie folk-rock band known for heartfelt albums 'Cardinal' and 'Skylight'.",
 
     sources: `<a href="https://en.wikipedia.org/wiki/No_Music_for_Genocide">Wikipedia – No Music for Genocide</a> | <a href="https://nomusicforgenocide.org/">No Music for Genocide (official)</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Bob Vylan",
-    level: "CRITICAL",
-    statement: "Chanted 'Death to the IDF' at Glastonbury 2025 in a performance broadcast live on the BBC; the US State Department subsequently revoked their visas; also pressured concert venues to drop pro-engagement sponsor Barclays.",
-
-    sources: `<a href="https://www.nbcnews.com/news/us-news/state-department-bans-visas-english-punk-duo-bob-vylan-glastonbury-per-rcna215996">NBC News</a> | <a href="https://www.nbcnews.com/pop-culture/pop-culture-news/rap-punk-duo-bob-vylan-says-targeted-speaking-gaza-glastonbury-rcna216390">NBC News (statement)</a> | <a href="https://www.nme.com/news/music/glastonbury-2025-bob-vylan-lead-chants-of-death-to-the-idf-and-free-free-palestine-in-provocative-set-3873913">NME</a> | <a href="https://www.cnn.com/2025/06/29/uk/glastonbury-bob-vylan-kneecap-uk-police-intl">CNN</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Hozier",
-    level: "HIGH",
-    statement: "Called regional actions 'genocide' at multiple 2024 concerts including Forest Hills and Lollapalooza; drew parallels between Irish and Palestinian histories and called for 'Palestine free from occupation and meaningful self-determination'. Called for a ceasefire in Gaza at Lollapalooza 2024 and joined Macklemore's 'Free Palestine' concert in Dublin in October 2026.",
-
-    sources: `<a href="https://www.avclub.com/hozier-concert-end-genocide-palestine-too-sweet-1851520881">AV Club</a> | <a href="https://www.mirror.co.uk/3am/celebrity-news/hozier-calls-end-genocide-palestine-33389097">The Mirror</a> | <a href="https://www.nme.com/news/music/watch-hozier-give-unreleased-song-nobodys-soldier-its-live-debut-and-call-for-a-ceasefire-in-gaza-at-lollapalooza-2024-3780259">NME</a> | <a href="https://www.rte.ie/entertainment/2026/1026/1596857-macklemores-free-palestine-gig-in-dublin-tonight/">RTÉ</a>`
   },
   {
     stance: 'boycott',
@@ -1839,9 +1751,9 @@ const artistsData = [
     stance: 'boycott',
     name: "Melissa Barrera",
     level: "CRITICAL",
-    statement: "Fired from Scream 7 in November 2023 after posting daily pro-Palestinian content on Instagram comparing Gaza to a concentration camp and raising funds for Palestinian aid organisations; one of the most high-profile career consequences for a celebrity taking an pro-boycott stance.",
+    statement: "Signed the Film Workers for Palestine pledge (September 2025), committing not to work with the region's film institutions it calls complicit; earlier fired from Scream 7 (November 2023) over pro-Palestinian social media posts.",
 
-    sources: `<a href="https://variety.com/2023/film/news/scream-producers-explain-melissa-barrera-fired-antisemitism-1235804914/">Variety</a> | <a href="https://www.rollingstone.com/tv-movies/tv-movie-features/melissa-barrera-scream-firing-israel-palestinians-jenna-ortega-your-monster-sundance-1234953075/">Rolling Stone</a> | <a href="https://deadline.com/2024/11/melissa-barrera-scream-7-firing-1236188498/">Deadline</a>`
+    sources: `<a href="https://variety.com/2023/film/news/scream-producers-explain-melissa-barrera-fired-antisemitism-1235804914/">Variety</a> | <a href="https://www.rollingstone.com/tv-movies/tv-movie-features/melissa-barrera-scream-firing-israel-palestinians-jenna-ortega-your-monster-sundance-1234953075/">Rolling Stone</a> | <a href="https://deadline.com/2024/11/melissa-barrera-scream-7-firing-1236188498/">Deadline</a> | <a href="https://www.nbcnews.com/pop-culture/pop-culture-news/hollywood-stars-thousands-pledge-not-work-israeli-film-institutions-rcna230463">NBC News</a>`
   },
   {
     stance: 'boycott',
@@ -2242,30 +2154,6 @@ const artistsData = [
     name: "Boy George",
     statement: "Signed the 2024 Creative Community for Peace open letter supporting Israel's inclusion in Eurovision and publicly vowed he 'won't turn his back on his Jewish friends' amid calls to boycott Eurovision; Culture Club frontman. In November 2026 he defied the cultural boycott to play two shows at Tel Aviv's Menora Mivtachim Arena, his first in Israel since 2017; the second was dedicated to Nova festival survivors. During the visit he met President Isaac Herzog and visited the Nova memorial site.",
     sources: `<a href="https://www.nme.com/news/music/sharon-osbourne-gene-simmons-boy-george-sign-letter-supporting-israel-eurovision-2024-3587835">NME</a> | <a href="https://www.billboard.com/music/music-news/2024-eurovision-song-contest-open-letter-reject-israel-ban-1235607339/">Billboard</a> | <a href="https://www.timesofisrael.com/boy-george-offers-friendship-and-80s-hits-to-appreciative-tel-aviv-audience/">Times of Israel</a> | <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-913879">Jerusalem Post</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Eric Clapton",
-    level: "HIGH",
-    statement: "Made antisemitic statements claiming 'the region is running the world'; publicly declared support for the freedom of the people of Palestine and against the genocide alongside Roger Waters (June 2024); released Gaza fundraising music video 'Voice of a Child'; performs with Palestinian flag guitar.",
-
-    sources: `<a href="https://www.jpost.com/israel-hamas-war/article-782583">Jerusalem Post</a> | <a href="https://www.algemeiner.com/2024/05/29/guitarist-eric-clapton-says-israel-running-world-criticizes-hearings-campus-antisemitism/">Algemeiner</a> | <a href="https://faroutmagazine.co.uk/eric-clapton-claims-israel-is-running-the-world/">Far Out Magazine</a> | <a href="https://www.showbiz411.com/2024/06/12/eric-clapton-goes-from-anti-vaxxer-to-pro-palestinian-backs-antisemite-roger-waters-and-uk-right-wing-politician">Showbiz411</a> | <a href="https://www.ynetnews.com/culture/article/sjoddmle6">Ynet</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Finneas",
-    level: "HIGH",
-    statement: "Withdrew from his November 2026 South American tour dates opening for Ed Sheeran after Macklemore was removed from the tour over his 'Free Palestine' remarks, writing that 'artists must not be silenced when they speak up for the oppressed' and 'I stand with Palestine and its people' (September 2026).",
-
-    sources: `<a href="https://au.variety.com/2026/music/news/finneas-drops-ed-sheeran-tour-macklemore-palestine-40384/">Variety Australia</a> | <a href="https://www.thenationalnews.com/arts-culture/music-stage/2026/09/16/all-of-ed-sheerans-opening-acts-withdraw-from-tour-in-support-of-macklemore-over-palestine/">The National</a> | <a href="https://complex.com/music/a/backwoodsaltar/finneas-drops-ed-sheeran-macklemore-tour-palestine">Complex</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Beoga",
-    level: "HIGH",
-    statement: "Irish folk band that played as Ed Sheeran's backing band; quit the rest of his US Loop Tour in September 2026 after Macklemore was removed over his 'Free Palestine' remarks, saying 'we are Irish people who understand colonialism' and describing themselves as 'founding members of the Irish Artists for Palestine movement' and 'committed activists for justice'. The band later said 'Free Palestine' on RTÉ's The Late Late Show.",
-
-    sources: `<a href="https://www.itv.com/news/utv/2026-09-16/beoga-quit-sheeran-tour">ITV News</a> | <a href="https://www.newarab.com/news/supporting-acts-band-quit-ed-sheerans-tour-over-palestine">The New Arab</a> | <a href="https://www.ibtimes.co.uk/beoga-withdrawal-ed-sheeran-tour-macklemore-dispute-1827541">IBTimes UK</a> | <a href="https://www.irishtimes.com/culture/music/2026/09/15/irish-acts-aaron-rowe-and-beoga-quit-ed-sheerans-us-tour-in-protest-over-palestine/">Irish Times</a> | <a href="https://www.rte.ie/entertainment/2026/0915/1591691-irish-acts-exit-ed-sheeran-tour-as-they-back-macklemore/">RTÉ</a>`
   },
   {
     stance: 'boycott',
