@@ -270,13 +270,25 @@ ${he ? '' : '<script src="/shared-nav.js?v=9"></script>\n'}${alt ? alt + '\n' : 
 ${he ? `<header class="he-top"><div class="wrap"><a class="brand" href="/he/">ArtSiren</a><nav><a href="/he/">חיפוש במאגר</a><a href="/he/artist/">כל האמנים</a><a href="/sources">מקורות</a></nav></div></header>\n` : ''}`;
 }
 
+const SRC_TRACK = `<script>
+document.addEventListener('click',function(e){
+  var l=e.target.closest&&e.target.closest('ul.sources a');
+  if(!l||!window.gtag)return;
+  var h=document.querySelector('h1 .en-name')||document.querySelector('h1');
+  var d='';try{d=new URL(l.href).hostname.replace(/^www[.]/,'')}catch(x){}
+  gtag('event','source_click',{artist_name:h?h.textContent.trim():'',source_domain:d,page:document.documentElement.lang==='he'?'artist_page_he':'artist_page'});
+});
+</script>`;
+
 const FOOT_HE = `
+${SRC_TRACK}
 <footer class="he-foot">© 2026 ArtSiren · <a href="/he/">דף הבית</a> · <a href="/terms">תנאי שימוש</a> · <a href="/privacy#he">פרטיות</a></footer>
 </body>
 </html>
 `;
 
 const FOOT = `
+${SRC_TRACK}
 <script>
 function reportError(name,id){
   if(window.gtag)gtag('event','report_error_click',{artist_name:name,page:'artist_page'});

@@ -119,6 +119,15 @@ h2{font-size:1.15rem;margin:1.6rem 0 .6rem}
 </main>
 
 <script>
+document.addEventListener('click',function(e){
+  var l=e.target.closest&&e.target.closest('ul.sources a');
+  if(!l||!window.gtag)return;
+  var h=document.querySelector('h1 .en-name')||document.querySelector('h1');
+  var d='';try{d=new URL(l.href).hostname.replace(/^www[.]/,'')}catch(x){}
+  gtag('event','source_click',{artist_name:h?h.textContent.trim():'',source_domain:d,page:document.documentElement.lang==='he'?'artist_page_he':'artist_page'});
+});
+</script>
+<script>
 function reportError(name,id){
   if(window.gtag)gtag('event','report_error_click',{artist_name:name,page:'artist_page'});
   if(!window.openContact)return;

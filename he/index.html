@@ -2278,7 +2278,7 @@
             const sourcesCount = artist.sources ? artist.sources.length : 0;
             const sourcesHtml = artist.sources && artist.sources.length
                 ? artist.sources.map(s => `
-                    <a class="modal-source-link" href="${s.url || '#'}" target="_blank" rel="noopener">
+                    <a class="modal-source-link" href="${s.url || '#'}" target="_blank" rel="noopener" data-artist="${String(artist.name).replace(/"/g,'&quot;')}">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
                         <span class="modal-source-name">${s.name || s}</span>
                         <svg class="modal-source-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
@@ -2732,6 +2732,14 @@
             var s = document.getElementById('mobLangSheet');
             if (s) s.classList.remove('open');
         }
+    });
+    </script>
+<script>
+    document.addEventListener('click', function (e) {
+        var l = e.target.closest && e.target.closest('a.modal-source-link');
+        if (!l || !window.gtag) return;
+        var d = ''; try { d = new URL(l.href).hostname.replace(/^www\./, ''); } catch (x) {}
+        gtag('event', 'source_click', { artist_name: l.dataset.artist || '', source_domain: d, page: 'modal_he' });
     });
     </script>
 </body>
