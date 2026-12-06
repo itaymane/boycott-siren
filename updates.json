@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-06",
+  "type": "added",
+  "id": 354,
+  "name": "Bob Vylan"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "added",
+  "id": 10,
+  "name": "Charlotte Church"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "added",
+  "id": 342,
+  "name": "Damon Albarn"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "added",
+  "id": 268,
+  "name": "Dave Matthews Band"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "added",
+  "id": 384,
+  "name": "Eric Clapton"
+ },
+ {
   "date": "2026-11-30",
   "type": "removed",
   "id": 387,

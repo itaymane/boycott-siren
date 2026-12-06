@@ -1,6 +1,6 @@
 # ArtSiren
 
-> ArtSiren is a database of musicians, actors, directors and writers and their publicly documented stance on the cultural boycott of Israel. Every entry links to the news reporting it is based on. The database has 285 artists; 238 of them have at least 2 sources from established news outlets and a dedicated profile page.
+> ArtSiren is a database of musicians, actors, directors and writers and their publicly documented stance on the cultural boycott of Israel. Every entry links to the news reporting it is based on. The database has 285 artists; 243 of them have at least 2 sources from established news outlets and a dedicated profile page.
 
 ArtSiren also offers a free Chrome extension that shows an artist's stance on ticketing and streaming sites.
 

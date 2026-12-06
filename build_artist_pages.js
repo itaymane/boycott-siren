@@ -99,7 +99,10 @@ const MUSIC_GROUPS = new Set([
   'Broken Social Scene', 'Propagandhi', 'Anti-Flag', 'Grizzly Bear', 'Wet Leg', 'Dry Cleaning',
   'Black Country New Road', 'Beach Fossils', 'Pinegrove', 'Water from Your Eyes', 'Metallica'
 ]);
-const schemaType = a => MUSIC_GROUPS.has(a.name) ? 'MusicGroup' : 'Person';
+// Google's ProfilePage check rejects subtypes (MusicGroup failed validation 2026-12), so groups are
+// typed as Organization with MusicGroup kept as additionalType.
+const schemaType = a => MUSIC_GROUPS.has(a.name) ? 'Organization' : 'Person';
+const schemaExtra = a => MUSIC_GROUPS.has(a.name) ? { additionalType: 'https://schema.org/MusicGroup' } : {};
 // Google wants a full ISO 8601 datetime with timezone, not a bare date.
 const isoDateTime = d => d + 'T00:00:00+00:00';
 
@@ -354,7 +357,7 @@ function artistPage(a) {
         { '@type': 'ListItem', position: 3, name: a.name, item: url }
       ]
     },
-    mainEntity: { '@type': schemaType(a), name: a.name, description: a.statement, url, ...(a.image ? { image: a.image } : {}) },
+    mainEntity: { '@type': schemaType(a), ...schemaExtra(a), name: a.name, description: a.statement, url, ...(a.image ? { image: a.image } : {}) },
     citation: sources.map(s => ({ '@type': 'CreativeWork', name: s.name, url: s.url }))
   };
 
@@ -481,7 +484,7 @@ function heArtistPage(a) {
       { '@type': 'ListItem', position: 1, name: 'ArtSiren', item: SITE + '/he/' },
       { '@type': 'ListItem', position: 2, name: 'כל האמנים', item: SITE + '/he/artist/' },
       { '@type': 'ListItem', position: 3, name: nh, item: url }] },
-    mainEntity: { '@type': schemaType(a), name: a.name, alternateName: nh, description: t.statement_he, url, ...(a.image ? { image: a.image } : {}) },
+    mainEntity: { '@type': schemaType(a), ...schemaExtra(a), name: a.name, alternateName: nh, description: t.statement_he, url, ...(a.image ? { image: a.image } : {}) },
     citation: sources.map(s => ({ '@type': 'CreativeWork', name: s.name, url: s.url }))
   };
   const initials = a.name.split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase();

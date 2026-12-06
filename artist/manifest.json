@@ -88,6 +88,17 @@
     "sources": "8b81e16642df"
    }
   },
+  "10": {
+   "name": "Charlotte Church",
+   "slug": "charlotte-church",
+   "hash": "70d0e672c187",
+   "modified": "2026-12-06",
+   "f": {
+    "stance": "ef0ce12f3ae8",
+    "statement": "219b60f40b14",
+    "sources": "f3a8676465f4"
+   }
+  },
   "12": {
    "name": "Björk",
    "slug": "bjork",
@@ -2112,6 +2123,17 @@
     "sources": "88e4dc342551"
    }
   },
+  "268": {
+   "name": "Dave Matthews Band",
+   "slug": "dave-matthews-band",
+   "hash": "4dd5b7adf5cd",
+   "modified": "2026-12-06",
+   "f": {
+    "stance": "ef0ce12f3ae8",
+    "statement": "6d63e209dd74",
+    "sources": "5731061e0244"
+   }
+  },
   "269": {
    "name": "Billie Eilish",
    "slug": "billie-eilish",
@@ -2772,6 +2794,17 @@
     "sources": "5363f61d0134"
    }
   },
+  "342": {
+   "name": "Damon Albarn",
+   "slug": "damon-albarn",
+   "hash": "c6ee4ffea660",
+   "modified": "2026-12-06",
+   "f": {
+    "stance": "ef0ce12f3ae8",
+    "statement": "1b38aedc8976",
+    "sources": "9d6fe837ecad"
+   }
+  },
   "343": {
    "name": "Michael Douglas",
    "slug": null,
@@ -2869,6 +2902,17 @@
     "stance": "9a620137572c",
     "statement": "f03c1d23e42a",
     "sources": "d798688c83fe"
+   }
+  },
+  "354": {
+   "name": "Bob Vylan",
+   "slug": "bob-vylan",
+   "hash": "71858bef4090",
+   "modified": "2026-12-06",
+   "f": {
+    "stance": "ef0ce12f3ae8",
+    "statement": "b49e65b329a9",
+    "sources": "42457b4f9c96"
    }
   },
   "355": {
@@ -3155,6 +3199,17 @@
     "stance": "35f0a4e79258",
     "statement": "a8897e010c21",
     "sources": "35ee785a609e"
+   }
+  },
+  "384": {
+   "name": "Eric Clapton",
+   "slug": "eric-clapton",
+   "hash": "d5515f22216d",
+   "modified": "2026-12-06",
+   "f": {
+    "stance": "ef0ce12f3ae8",
+    "statement": "f1d52f85b2af",
+    "sources": "f61f10ed064d"
    }
   },
   "385": {

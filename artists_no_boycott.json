@@ -26,6 +26,54 @@
   ]
  },
  {
+  "id": 10,
+  "name": "Charlotte Church",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Charlotte_Church_Focus_Wales_2013.jpg/330px-Charlotte_Church_Focus_Wales_2013.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Charlotte Church has repeatedly expressed support for Palestinians: she led the chant 'From the river to the sea, Palestine will be free' at a 2024 concert and publicly defended it, and said her family received threats over her support for Gaza. She has not signed a boycott pledge, refused to perform in Israel, or removed her music from Israel (as of December 2026).",
+  "sources": [
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/charlotte-church-defends-use-of-pro-palestinian-river-to-the-sea-chant-at-show-3593172"
+   },
+   {
+    "name": "NME (threats)",
+    "url": "https://www.nme.com/news/music/charlotte-church-says-her-family-have-been-threatened-by-some-pretty-scary-people-over-support-of-gaza-3600203"
+   },
+   {
+    "name": "Jerusalem Post",
+    "url": "https://www.jpost.com/diaspora/antisemitism/article-791953"
+   }
+  ]
+ },
+ {
+  "id": 268,
+  "name": "Dave Matthews Band",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Dave_Matthews_Band_-_Band_Shot_Melbourne_2005.jpg/330px-Dave_Matthews_Band_-_Band_Shot_Melbourne_2005.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Dave Matthews has repeatedly expressed support for Palestinians from the stage, shouting 'Free Palestine' at Dave Matthews Band concerts (June–July 2024); he also protested at the US Capitol during Benjamin Netanyahu's address to Congress (July 2024), saying 'I'm ashamed that my tax dollars are going to the brutalizing of an entire people.' The band has not signed a boycott pledge, refused to perform in Israel, or removed its music from Israel (as of December 2026).",
+  "sources": [
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/dave-matthews-ashamed-at-benjamin-netanyahus-visit-to-us-congress-3778344"
+   },
+   {
+    "name": "Variety",
+    "url": "https://variety.com/2024/music/news/dave-matthews-netanyahu-protest-disgusted-congress-1236084651/"
+   },
+   {
+    "name": "Newsweek",
+    "url": "https://www.newsweek.com/dave-matthews-protest-congress-benjamin-netanyahu-1930973"
+   },
+   {
+    "name": "Billboard",
+    "url": "https://www.billboard.com/culture/politics/dave-matthews-protests-israel-prime-minister-netanyu-us-congress-visit-1235740320/"
+   }
+  ]
+ },
+ {
   "id": 269,
   "name": "Billie Eilish",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/330px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg",
@@ -92,6 +140,58 @@
   ]
  },
  {
+  "id": 342,
+  "name": "Damon Albarn",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/BlurWembley090723_%28171_of_172%29_%28cropped%29.jpg/330px-BlurWembley090723_%28171_of_172%29_%28cropped%29.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Damon Albarn has repeatedly spoken out for Palestinians in public: he dedicated a Glastonbury appearance to 'all the children in Palestine' (June 2024), called the war in Gaza a genocide and said 'I'm with the Palestinians' (August 2025), and performed with Gorillaz at the Together for Palestine benefit concert at Wembley (September 2025). He has not signed a boycott pledge, refused to perform in Israel, or removed his music from Israel (as of December 2026).",
+  "sources": [
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/damon-albarn-on-the-genocide-in-gaza-we-cannot-deny-the-palestinians-their-existence-3883749"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/watch-damon-albarn-and-gorillaz-performance-at-together-for-palestine-3893405"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/damon-albarn-speaks-on-palestine-at-glastonbury-importance-of-voting-in-uk-general-election-next-week-3769928"
+   },
+   {
+    "name": "Stereogum",
+    "url": "https://stereogum.com/2318717/damon-albarn-talks-gaza-genocide-new-gorillaz-music/news"
+   }
+  ]
+ },
+ {
+  "id": 354,
+  "name": "Bob Vylan",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/BOB_VYLAN_in_Los_Angeles_on_October_9th_2022._Photographed_by_Ithaka_Darin_Pappas.jpg/330px-BOB_VYLAN_in_Los_Angeles_on_October_9th_2022._Photographed_by_Ithaka_Darin_Pappas.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Bob Vylan have used their concerts to support Palestinians: at Glastonbury 2025 they led chants of 'Free, free Palestine' and 'Death to the IDF' in a set broadcast live by the BBC, after which the US State Department revoked their visas. The duo has not signed a boycott pledge, refused to perform in Israel, or removed their music from Israel (as of December 2026).",
+  "sources": [
+   {
+    "name": "NBC News – Visa Ban",
+    "url": "https://www.nbcnews.com/news/us-news/state-department-bans-visas-english-punk-duo-bob-vylan-glastonbury-per-rcna215996"
+   },
+   {
+    "name": "NBC News – Bob Vylan Response",
+    "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/rap-punk-duo-bob-vylan-says-targeted-speaking-gaza-glastonbury-rcna216390"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/glastonbury-2025-bob-vylan-lead-chants-of-death-to-the-idf-and-free-free-palestine-in-provocative-set-3873913"
+   },
+   {
+    "name": "CNN",
+    "url": "https://www.cnn.com/2025/06/29/uk/glastonbury-bob-vylan-kneecap-uk-police-intl"
+   }
+  ]
+ },
+ {
   "id": 355,
   "name": "Hozier",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Hozier_2015_01_%28cropped%29.jpg/330px-Hozier_2015_01_%28cropped%29.jpg",
@@ -114,6 +214,36 @@
    {
     "name": "RTÉ",
     "url": "https://www.rte.ie/entertainment/2026/1026/1596857-macklemores-free-palestine-gig-in-dublin-tonight/"
+   }
+  ]
+ },
+ {
+  "id": 384,
+  "name": "Eric Clapton",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Eric_Clapton_in_Denver_2023.jpg/330px-Eric_Clapton_in_Denver_2023.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Eric Clapton has repeatedly voiced support for Palestinians: he declared support 'for the freedom of the people of Palestine' and 'against the genocide' alongside Roger Waters (June 2024), released the Gaza fundraising video 'Voice of a Child', has played a guitar painted with the Palestinian flag in concert, and said 'Israel is running the world' (May 2024). He has not signed a boycott pledge, refused to perform in Israel, or removed his music from Israel (as of December 2026).",
+  "sources": [
+   {
+    "name": "Jerusalem Post",
+    "url": "https://www.jpost.com/diaspora/antisemitism/article-804047"
+   },
+   {
+    "name": "Algemeiner",
+    "url": "https://www.algemeiner.com/2024/05/29/guitarist-eric-clapton-says-israel-running-world-criticizes-hearings-campus-antisemitism/"
+   },
+   {
+    "name": "Far Out Magazine",
+    "url": "https://faroutmagazine.co.uk/eric-clapton-claims-israel-is-running-the-world/"
+   },
+   {
+    "name": "Showbiz411",
+    "url": "https://www.showbiz411.com/2024/06/12/eric-clapton-goes-from-anti-vaxxer-to-pro-palestinian-backs-antisemite-roger-waters-and-uk-right-wing-politician"
+   },
+   {
+    "name": "Ynet",
+    "url": "https://www.ynetnews.com/culture/article/sjoddmle6"
    }
   ]
  }
