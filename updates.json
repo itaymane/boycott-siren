@@ -1,9 +1,78 @@
 [
  {
   "date": "2026-12-06",
+  "type": "updated",
+  "id": 240,
+  "name": "Adrienne Rich",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 235,
+  "name": "Ahdaf Soueif",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 227,
+  "name": "Alexei Sayle",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 190,
+  "name": "Anti-Flag",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 106,
+  "name": "Asif Kapadia",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 45,
+  "name": "Blood Orange",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
   "type": "added",
   "id": 354,
   "name": "Bob Vylan"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 33,
+  "name": "Caribou",
+  "changes": [
+   "statement",
+   "sources"
+  ]
  },
  {
   "date": "2026-12-06",
@@ -13,9 +82,29 @@
  },
  {
   "date": "2026-12-06",
+  "type": "updated",
+  "id": 88,
+  "name": "Cynthia Nixon",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
   "type": "added",
   "id": 342,
   "name": "Damon Albarn"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 85,
+  "name": "Danny Glover",
+  "changes": [
+   "statement",
+   "sources"
+  ]
  },
  {
   "date": "2026-12-06",
@@ -25,9 +114,527 @@
  },
  {
   "date": "2026-12-06",
+  "type": "updated",
+  "id": 48,
+  "name": "Denzel Curry",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 49,
+  "name": "Destroy Boys",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 42,
+  "name": "Enter Shikari",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
   "type": "added",
   "id": 384,
   "name": "Eric Clapton"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 43,
+  "name": "Fever Ray",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 120,
+  "name": "Gil Scott-Heron",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 285,
+  "name": "Grizzly Bear",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 24,
+  "name": "Hot Chip",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 130,
+  "name": "Iain Banks",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 51,
+  "name": "Jane Remover",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 374,
+  "name": "Jhumpa Lahiri",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 96,
+  "name": "Joe Alwyn",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 365,
+  "name": "Joe Locke",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 129,
+  "name": "John Berger",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 87,
+  "name": "John Cusack",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 376,
+  "name": "Jonathan Lethem",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 92,
+  "name": "Julie Christie",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 93,
+  "name": "Juliet Stevenson",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 177,
+  "name": "Kae Tempest",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 82,
+  "name": "Khalid Abdalla",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 56,
+  "name": "Lambrini Girls",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 97,
+  "name": "Lena Headey",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 153,
+  "name": "Liam Cunningham",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 71,
+  "name": "Loraine James",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 175,
+  "name": "Lowkey",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 185,
+  "name": "Lupe Fiasco",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 60,
+  "name": "Maurice Louca",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 83,
+  "name": "Maxine Peake",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 80,
+  "name": "Miriam Margolyes",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 72,
+  "name": "Model/Actriz",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 61,
+  "name": "Mogwai",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 234,
+  "name": "Mohammed El-Kurd",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 63,
+  "name": "Nicolás Jaar",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 286,
+  "name": "Nilüfer Yanya",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 64,
+  "name": "Nourished by Time",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 75,
+  "name": "Olivia Colman",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 94,
+  "name": "Paapa Essiedu",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 375,
+  "name": "Percival Everett",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 8,
+  "name": "Peter Gabriel",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 118,
+  "name": "Propagandhi",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 262,
+  "name": "Rebecca Hall",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 79,
+  "name": "Riz Ahmed",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 388,
+  "name": "Russ Millions",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 187,
+  "name": "Santana",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 66,
+  "name": "Smerz",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 348,
+  "name": "Sudan Archives",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 84,
+  "name": "Susan Sarandon",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 236,
+  "name": "Tariq Ali",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 52,
+  "name": "The Blessed Madonna",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 44,
+  "name": "The Knife",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 254,
+  "name": "Toni Collette",
+  "changes": [
+   "statement"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 226,
+  "name": "Wallace Shawn",
+  "changes": [
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "type": "updated",
+  "id": 279,
+  "name": "Wet Leg",
+  "changes": [
+   "statement",
+   "sources"
+  ]
  },
  {
   "date": "2026-11-30",

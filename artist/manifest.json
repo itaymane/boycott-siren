@@ -80,12 +80,12 @@
   "8": {
    "name": "Peter Gabriel",
    "slug": "peter-gabriel",
-   "hash": "ef82f623214c",
-   "modified": "2026-11-26",
+   "hash": "80ef64f74fcd",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "2161c09614bf",
-    "sources": "8b81e16642df"
+    "statement": "0cebe3a8691b",
+    "sources": "f29ccc93cb81"
    }
   },
   "10": {
@@ -234,12 +234,12 @@
   "24": {
    "name": "Hot Chip",
    "slug": "hot-chip",
-   "hash": "f1d20dedfb2f",
-   "modified": "2026-11-26",
+   "hash": "be9f13702a25",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "234e7bfbb4a2",
-    "sources": "f2e13c37eec0"
+    "statement": "edbda48aadfb",
+    "sources": "a91278f1258d"
    }
   },
   "25": {
@@ -333,12 +333,12 @@
   "33": {
    "name": "Caribou",
    "slug": "caribou",
-   "hash": "1c4b9daebbdb",
+   "hash": "863267bc1f5c",
    "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "113da4debb88",
-    "sources": "f2e13c37eec0"
+    "statement": "d13a3eee022d",
+    "sources": "1423d70cf507"
    }
   },
   "34": {
@@ -432,45 +432,45 @@
   "42": {
    "name": "Enter Shikari",
    "slug": "enter-shikari",
-   "hash": "cff5342850e0",
-   "modified": "2026-11-26",
+   "hash": "e6b07266f268",
+   "modified": "2026-12-06",
    "f": {
-    "stance": "9a620137572c",
-    "statement": "2eda6828e49b",
-    "sources": "f2e13c37eec0"
+    "stance": "ef0ce12f3ae8",
+    "statement": "a3d494bd2d91",
+    "sources": "0d96fffb83f8"
    }
   },
   "43": {
    "name": "Fever Ray",
    "slug": "fever-ray",
-   "hash": "1e28fadcab76",
-   "modified": "2026-11-26",
+   "hash": "a48ab19ec0f2",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "fd2819492e21",
-    "sources": "f2e13c37eec0"
+    "statement": "12f685ebf935",
+    "sources": "44bb0bb56520"
    }
   },
   "44": {
    "name": "The Knife",
    "slug": "the-knife",
-   "hash": "0b6c5505bea0",
-   "modified": "2026-11-26",
+   "hash": "1e9f4dbeca05",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "397a2e1fa7c5",
-    "sources": "f2e13c37eec0"
+    "statement": "dc0a22d34b6f",
+    "sources": "41510a9c980f"
    }
   },
   "45": {
    "name": "Blood Orange",
    "slug": "blood-orange",
-   "hash": "bdb79da0c3a2",
-   "modified": "2026-11-26",
+   "hash": "7c7dae56ba8f",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "cc7f44376764",
-    "sources": "f2e13c37eec0"
+    "statement": "791d1aa620c2",
+    "sources": "9705fc5a35e5"
    }
   },
   "46": {
@@ -498,23 +498,23 @@
   "48": {
    "name": "Denzel Curry",
    "slug": "denzel-curry",
-   "hash": "163c03fca4a6",
-   "modified": "2026-11-26",
+   "hash": "d2e0a496df51",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "5a4d81b2a20e",
-    "sources": "f2e13c37eec0"
+    "statement": "158f3e124a62",
+    "sources": "1cd579473564"
    }
   },
   "49": {
    "name": "Destroy Boys",
    "slug": "destroy-boys",
-   "hash": "bafc71d0f03e",
-   "modified": "2026-11-26",
+   "hash": "362ffb61b20e",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "dc3609d953b2",
-    "sources": "f2e13c37eec0"
+    "statement": "a32bd5ef9495",
+    "sources": "9705fc5a35e5"
    }
   },
   "50": {
@@ -531,23 +531,23 @@
   "51": {
    "name": "Jane Remover",
    "slug": "jane-remover",
-   "hash": "f0978290cba2",
-   "modified": "2026-11-26",
+   "hash": "6445e4ddd664",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "952d1b68ee75",
-    "sources": "f2e13c37eec0"
+    "statement": "5310da7c7a6a",
+    "sources": "0d8d67ecab9f"
    }
   },
   "52": {
    "name": "The Blessed Madonna",
    "slug": "the-blessed-madonna",
-   "hash": "000ea33f1e24",
-   "modified": "2026-11-26",
+   "hash": "d6653026dd31",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "3a5201623567",
-    "sources": "f2e13c37eec0"
+    "statement": "940410ca7536",
+    "sources": "9705fc5a35e5"
    }
   },
   "53": {
@@ -586,12 +586,12 @@
   "56": {
    "name": "Lambrini Girls",
    "slug": "lambrini-girls",
-   "hash": "8f6bacbd7ce0",
-   "modified": "2026-11-26",
+   "hash": "b196b6572746",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "60ba934d5d31",
-    "sources": "f2e13c37eec0"
+    "statement": "be80e40ec74d",
+    "sources": "c688ffe34b2d"
    }
   },
   "57": {
@@ -630,23 +630,23 @@
   "60": {
    "name": "Maurice Louca",
    "slug": "maurice-louca",
-   "hash": "0a12c6fee170",
-   "modified": "2026-11-26",
+   "hash": "6b7f4ce24d94",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "daac10f10b6d",
-    "sources": "f2e13c37eec0"
+    "statement": "75941605eb14",
+    "sources": "f3b82d8332ab"
    }
   },
   "61": {
    "name": "Mogwai",
    "slug": "mogwai",
-   "hash": "c9cba69756c7",
-   "modified": "2026-11-26",
+   "hash": "fe10510aca9f",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "b74ba64b168e",
-    "sources": "f2e13c37eec0"
+    "statement": "edbda48aadfb",
+    "sources": "a91278f1258d"
    }
   },
   "62": {
@@ -663,23 +663,23 @@
   "63": {
    "name": "Nicolás Jaar",
    "slug": "nicolas-jaar",
-   "hash": "0263db3ce184",
-   "modified": "2026-11-26",
+   "hash": "f2cddb1183d7",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "8bd0c119996f",
-    "sources": "f2e13c37eec0"
+    "statement": "c2ebdb4eae27",
+    "sources": "3e4350e468eb"
    }
   },
   "64": {
    "name": "Nourished by Time",
    "slug": "nourished-by-time",
-   "hash": "86247f622ca2",
-   "modified": "2026-11-26",
+   "hash": "5750c95b6145",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "78d5523f8e9a",
-    "sources": "f2e13c37eec0"
+    "statement": "5bb8b24437e9",
+    "sources": "5257cdeaf0b3"
    }
   },
   "65": {
@@ -696,12 +696,12 @@
   "66": {
    "name": "Smerz",
    "slug": "smerz",
-   "hash": "9330932b081d",
-   "modified": "2026-11-26",
+   "hash": "11a1b00b08e6",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "7d6bb61f233c",
-    "sources": "f2e13c37eec0"
+    "statement": "edbda48aadfb",
+    "sources": "a91278f1258d"
    }
   },
   "67": {
@@ -751,23 +751,23 @@
   "71": {
    "name": "Loraine James",
    "slug": "loraine-james",
-   "hash": "09837f3d006a",
-   "modified": "2026-11-26",
+   "hash": "cc2f66b0618f",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "98dbae428f4e",
-    "sources": "f2e13c37eec0"
+    "statement": "2c496cd48ce8",
+    "sources": "0198e3d93ce8"
    }
   },
   "72": {
    "name": "Model/Actriz",
    "slug": "model-actriz",
-   "hash": "f02b0baf74e5",
-   "modified": "2026-11-26",
+   "hash": "5ba9e73a5506",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "78a02dbe93f9",
-    "sources": "f2e13c37eec0"
+    "statement": "f0a6450eeac2",
+    "sources": "c639b7638db3"
    }
   },
   "73": {
@@ -795,12 +795,12 @@
   "75": {
    "name": "Olivia Colman",
    "slug": "olivia-colman",
-   "hash": "6b18f5ac065b",
-   "modified": "2026-11-26",
+   "hash": "f25b8f7ff954",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "63cbaffd383b",
-    "sources": "6be15826bbc3"
+    "statement": "25209570961a",
+    "sources": "7c579c0279e8"
    }
   },
   "76": {
@@ -839,23 +839,23 @@
   "79": {
    "name": "Riz Ahmed",
    "slug": "riz-ahmed",
-   "hash": "b5c7d05237a8",
-   "modified": "2026-11-26",
+   "hash": "adeeb3dcfe55",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "87b305180dee",
-    "sources": "6be15826bbc3"
+    "statement": "0b68cd21d24e",
+    "sources": "7c579c0279e8"
    }
   },
   "80": {
    "name": "Miriam Margolyes",
    "slug": "miriam-margolyes",
-   "hash": "07446f80d9ca",
-   "modified": "2026-11-26",
+   "hash": "089bbf56e2f5",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "36293426dfea",
-    "sources": "d91848978830"
+    "statement": "903de2288275",
+    "sources": "0a4fb2509d87"
    }
   },
   "81": {
@@ -872,45 +872,45 @@
   "82": {
    "name": "Khalid Abdalla",
    "slug": "khalid-abdalla",
-   "hash": "f207e0dfff78",
-   "modified": "2026-11-26",
+   "hash": "87dea7e0e9c9",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "edd7415d29f3",
-    "sources": "f753e88da40d"
+    "statement": "785a87d95332",
+    "sources": "a13775db002f"
    }
   },
   "83": {
    "name": "Maxine Peake",
    "slug": "maxine-peake",
-   "hash": "322730504d46",
-   "modified": "2026-11-26",
+   "hash": "e26f23c6b7ea",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "b2c1ddf39566",
+    "statement": "7991e8635bb9",
     "sources": "280ef8eb412a"
    }
   },
   "84": {
    "name": "Susan Sarandon",
    "slug": "susan-sarandon",
-   "hash": "cac03c746409",
-   "modified": "2026-11-26",
+   "hash": "979b7e4db618",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "95dce11d736b",
-    "sources": "2a25852f4c64"
+    "statement": "567d9331d2e6",
+    "sources": "2e1900824c38"
    }
   },
   "85": {
    "name": "Danny Glover",
    "slug": "danny-glover",
-   "hash": "adc7667c9bb4",
-   "modified": "2026-11-26",
+   "hash": "b38519883318",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "ff5a3e392535",
-    "sources": "ea0da28905b1"
+    "statement": "995331b87162",
+    "sources": "b70b6f1e6134"
    }
   },
   "87": {
@@ -920,19 +920,19 @@
    "modified": null,
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "529b72aa4c51",
+    "statement": "dbd243253b59",
     "sources": "0eb05b783986"
    }
   },
   "88": {
    "name": "Cynthia Nixon",
    "slug": "cynthia-nixon",
-   "hash": "77f23909a4aa",
-   "modified": "2026-11-26",
+   "hash": "b451b3efa701",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "b690d53e02aa",
-    "sources": "d7cbcffdd39e"
+    "statement": "4281739ea55c",
+    "sources": "af37ae82146b"
    }
   },
   "89": {
@@ -975,8 +975,8 @@
    "modified": null,
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "5cb0de64d626",
-    "sources": "947c9cd32d01"
+    "statement": "f2813ec8f83d",
+    "sources": "1d4bc1a5eddf"
    }
   },
   "93": {
@@ -986,19 +986,19 @@
    "modified": null,
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "1013a3f20820",
-    "sources": "f2664fefbc46"
+    "statement": "06f8289bc44d",
+    "sources": "adb187cc44ca"
    }
   },
   "94": {
    "name": "Paapa Essiedu",
-   "slug": null,
-   "hash": null,
-   "modified": null,
+   "slug": "paapa-essiedu",
+   "hash": "fc58e0b7a14e",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "d25f02d08eb8",
-    "sources": "f144dce3dc5e"
+    "statement": "966900d5d794",
+    "sources": "49ecb06145d5"
    }
   },
   "95": {
@@ -1015,12 +1015,12 @@
   "96": {
    "name": "Joe Alwyn",
    "slug": "joe-alwyn",
-   "hash": "8c911c54c04d",
-   "modified": "2026-11-26",
+   "hash": "e7ed077acfe4",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "d19d48140128",
-    "sources": "d4cbbc823a0d"
+    "statement": "6c480aace92b",
+    "sources": "e3c7de673a0a"
    }
   },
   "97": {
@@ -1030,8 +1030,8 @@
    "modified": null,
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "9a648fdcb0a4",
-    "sources": "31fcfdfff21b"
+    "statement": "20651da075df",
+    "sources": "7ed7f694f931"
    }
   },
   "98": {
@@ -1092,12 +1092,12 @@
   "106": {
    "name": "Asif Kapadia",
    "slug": "asif-kapadia",
-   "hash": "72c45eeb6b93",
-   "modified": "2026-11-26",
+   "hash": "02b81b27d6b6",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "680c2a63cc48",
-    "sources": "a6f03df88355"
+    "statement": "15cf6fb8ba2f",
+    "sources": "d57502615656"
    }
   },
   "109": {
@@ -1162,8 +1162,8 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "0537328122f7",
-    "sources": "714154110606"
+    "statement": "6cc8b63f3ce1",
+    "sources": "cf6a7f2e2c58"
    }
   },
   "119": {
@@ -1180,12 +1180,12 @@
   "120": {
    "name": "Gil Scott-Heron",
    "slug": "gil-scott-heron",
-   "hash": "ff70c2773527",
-   "modified": "2026-11-26",
+   "hash": "de7c05192a8b",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "15ce2fe7dd9c",
-    "sources": "23e1e2b5979a"
+    "statement": "deda41a266c1",
+    "sources": "3b51918c7a01"
    }
   },
   "121": {
@@ -1278,24 +1278,24 @@
   },
   "129": {
    "name": "John Berger",
-   "slug": null,
-   "hash": null,
-   "modified": null,
+   "slug": "john-berger",
+   "hash": "bf2c5271fe04",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "b2adedd15ee2",
-    "sources": "c6ce9312f097"
+    "statement": "cb38304937ad",
+    "sources": "5561f8f6ea23"
    }
   },
   "130": {
    "name": "Iain Banks",
    "slug": "iain-banks",
-   "hash": "987e580218e9",
-   "modified": "2026-11-26",
+   "hash": "95b84183f2e9",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "4ba0694c8a2e",
-    "sources": "d355618a8c1e"
+    "statement": "a7f14484a560",
+    "sources": "ae5d3055c149"
    }
   },
   "131": {
@@ -1400,12 +1400,12 @@
   "153": {
    "name": "Liam Cunningham",
    "slug": "liam-cunningham",
-   "hash": "f2ae014f818d",
-   "modified": "2026-11-26",
+   "hash": "fcf174d712ff",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "79b857e03a84",
-    "sources": "f90b8bd50811"
+    "statement": "d7f1f4ab5155",
+    "sources": "2a1ac4069b17"
    }
   },
   "154": {
@@ -1576,12 +1576,12 @@
   "175": {
    "name": "Lowkey",
    "slug": "lowkey",
-   "hash": "e87dd36cb259",
-   "modified": "2026-11-26",
+   "hash": "a7376de3688d",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "1f9e60ed3de6",
-    "sources": "e0e4ab9f46c3"
+    "statement": "31e99ed490a8",
+    "sources": "e2530e6834e5"
    }
   },
   "176": {
@@ -1598,11 +1598,11 @@
   "177": {
    "name": "Kae Tempest",
    "slug": "kae-tempest",
-   "hash": "b82c4d1e0ee0",
-   "modified": "2026-11-26",
+   "hash": "1371f5944a68",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "225585e88cb1",
+    "statement": "a2d1b2c5028f",
     "sources": "368c027dc67c"
    }
   },
@@ -1653,23 +1653,23 @@
   "185": {
    "name": "Lupe Fiasco",
    "slug": "lupe-fiasco",
-   "hash": "31eab3fe296f",
-   "modified": "2026-11-26",
+   "hash": "48ecc788f970",
+   "modified": "2026-12-06",
    "f": {
-    "stance": "9a620137572c",
-    "statement": "8338f241eeaf",
-    "sources": "a1690577ae24"
+    "stance": "ef0ce12f3ae8",
+    "statement": "cf1555a1371f",
+    "sources": "6853d5ee9a2d"
    }
   },
   "187": {
    "name": "Santana",
    "slug": "santana",
-   "hash": "4de1f62a8f2d",
-   "modified": "2026-11-26",
+   "hash": "d8e3876493de",
+   "modified": "2026-12-06",
    "f": {
-    "stance": "9a620137572c",
-    "statement": "10bb3d9abfa2",
-    "sources": "ed5296a4ec20"
+    "stance": "daf68981f3f0",
+    "statement": "13e75c6b9f7f",
+    "sources": "cb69f2e8389e"
    }
   },
   "190": {
@@ -1679,8 +1679,8 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "bd5fb88063a4",
-    "sources": "f0b9c6fb2e2e"
+    "statement": "88acb62540b4",
+    "sources": "5ea1fd9c79d5"
    }
   },
   "191": {
@@ -1741,23 +1741,23 @@
   "226": {
    "name": "Wallace Shawn",
    "slug": "wallace-shawn",
-   "hash": "1dd9935b9c0b",
-   "modified": "2026-11-26",
+   "hash": "d30435aa2e9f",
+   "modified": "2026-12-06",
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "11cd0d712801",
-    "sources": "e48993854ca5"
+    "statement": "fb16bdbf795d",
+    "sources": "a4b2822c4d6c"
    }
   },
   "227": {
    "name": "Alexei Sayle",
    "slug": "alexei-sayle",
-   "hash": "c004738b2afb",
-   "modified": "2026-11-26",
+   "hash": "c010db811c91",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "ee28421f68c2",
-    "sources": "1ff2caa01edc"
+    "statement": "cef35a407468",
+    "sources": "f5952fe319d7"
    }
   },
   "232": {
@@ -1785,12 +1785,12 @@
   "234": {
    "name": "Mohammed El-Kurd",
    "slug": "mohammed-el-kurd",
-   "hash": "6ae27d0aa368",
-   "modified": "2026-11-26",
+   "hash": "30740b8a0ecb",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "00de9640516a",
-    "sources": "3e025db52a01"
+    "statement": "983b00621dd8",
+    "sources": "47428dd623f6"
    }
   },
   "235": {
@@ -1800,8 +1800,8 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "b85cb09239e9",
-    "sources": "a7534318f85e"
+    "statement": "1aa9d5803b56",
+    "sources": "7329dc218862"
    }
   },
   "236": {
@@ -1811,8 +1811,8 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "993a9974b7a9",
-    "sources": "49395ae33b02"
+    "statement": "23ba155ef8d2",
+    "sources": "7149c76195ab"
    }
   },
   "237": {
@@ -1833,7 +1833,7 @@
    "modified": null,
    "f": {
     "stance": "b07ce97f9121",
-    "statement": "f9f2eea2b4f0",
+    "statement": "976480bf8953",
     "sources": "d1fb8a5a304c"
    }
   },
@@ -1987,7 +1987,7 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "26f0a87009dc",
+    "statement": "499bdcfe5e3e",
     "sources": "3a4355e7fb8c"
    }
   },
@@ -2071,12 +2071,12 @@
   "262": {
    "name": "Rebecca Hall",
    "slug": "rebecca-hall",
-   "hash": "7e6c10033366",
-   "modified": "2026-11-26",
+   "hash": "a9b3a5b1ccfa",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "05d2d4bd937b",
-    "sources": "ca111aeb1794"
+    "statement": "1d09481564f0",
+    "sources": "6d23aa139b0f"
    }
   },
   "263": {
@@ -2207,8 +2207,8 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "c8404c1b7e24",
-    "sources": "63b28cf41e39"
+    "statement": "a32bd5ef9495",
+    "sources": "43bcc43ed85b"
    }
   },
   "282": {
@@ -2235,24 +2235,24 @@
   },
   "285": {
    "name": "Grizzly Bear",
-   "slug": null,
-   "hash": null,
-   "modified": null,
+   "slug": "grizzly-bear",
+   "hash": "d63e4a6ca396",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "eb8d40c000e6",
-    "sources": "79da1f1f2639"
+    "statement": "1cbdb6ed060e",
+    "sources": "1bdb515d8c65"
    }
   },
   "286": {
    "name": "Nilüfer Yanya",
    "slug": "nilufer-yanya",
-   "hash": "a8fbc78f5af8",
-   "modified": "2026-11-26",
+   "hash": "35ec333278de",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "9a0d7a4376f9",
-    "sources": "1b9518ec9d2f"
+    "statement": "940410ca7536",
+    "sources": "78279f8cd663"
    }
   },
   "287": {
@@ -2856,8 +2856,8 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "25727cd0881f",
-    "sources": "d798688c83fe"
+    "statement": "3b1293d99629",
+    "sources": "b75e3ada448a"
    }
   },
   "350": {
@@ -3032,8 +3032,8 @@
    "modified": null,
    "f": {
     "stance": "9a620137572c",
-    "statement": "e3943dd1a8cd",
-    "sources": "95fb99206d0f"
+    "statement": "f2813ec8f83d",
+    "sources": "8c0b5238c1b6"
    }
   },
   "366": {
@@ -3127,34 +3127,34 @@
   "374": {
    "name": "Jhumpa Lahiri",
    "slug": "jhumpa-lahiri",
-   "hash": "e89a5c224e4c",
-   "modified": "2026-11-26",
+   "hash": "86f3f1e893ce",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "50aaa75a46ad",
-    "sources": "c4de86c4a04c"
+    "statement": "3aed43e540d5",
+    "sources": "a4a0cbaab0c1"
    }
   },
   "375": {
    "name": "Percival Everett",
    "slug": "percival-everett",
-   "hash": "58111fb097c4",
-   "modified": "2026-11-26",
+   "hash": "c8e5ce363ae8",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "fbfd72d796d6",
-    "sources": "c4de86c4a04c"
+    "statement": "7a81500e383e",
+    "sources": "26aaaecf8804"
    }
   },
   "376": {
    "name": "Jonathan Lethem",
    "slug": "jonathan-lethem",
-   "hash": "b5d152d2d01a",
-   "modified": "2026-11-26",
+   "hash": "b8f819694a3a",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
-    "statement": "fecacd6b195d",
-    "sources": "c4de86c4a04c"
+    "statement": "6c48e179255b",
+    "sources": "a4a0cbaab0c1"
    }
   },
   "377": {
@@ -3230,7 +3230,7 @@
    "modified": null,
    "f": {
     "stance": "d94fb2c4bb18",
-    "statement": "88e0e1a580c1",
+    "statement": "93cf191bd3aa",
     "sources": "67a95fd09636"
    }
   },

@@ -196,6 +196,7 @@ h1{font-size:1.75rem;line-height:1.2;letter-spacing:-.01em}
 .badge.welcomes{color:var(--welcomes);background:var(--welcomes-bg)}
 .badge.unclear{color:var(--unclear);background:var(--unclear-bg)}
 .badge.none{color:var(--unclear);background:var(--unclear-bg)}
+.badge.pulled{color:#b42318;background:#fdecea}
 h2{font-size:1.15rem;margin:1.6rem 0 .6rem}
 .answer{font-size:1rem}
 .answer strong{font-weight:700}
@@ -381,7 +382,7 @@ ${avatar}
 <div>
 <h1>${esc(a.name)}</h1>
 <div class="cat">${esc(cat)}</div>
-<span class="badge ${st.key}">${esc(st.label)}</span>
+<span class="badge ${st.key}">${esc(st.label)}</span>${a.pulled ? ' <span class="badge pulled">Removed work from Israel</span>' : ''}
 </div>
 </header>
 
@@ -504,7 +505,7 @@ ${avatar}
 <div>
 <h1>${esc(nh)} <span class="en-name" dir="ltr">${esc(a.name)}</span></h1>
 <div class="cat">${esc(CAT_HE[a.category] || 'אמנות')}</div>
-<span class="badge ${st.key}">${esc(st.label)}</span>
+<span class="badge ${st.key}">${esc(st.label)}</span>${a.pulled ? ' <span class="badge pulled">יצירות הוסרו מישראל</span>' : ''}
 </div>
 </header>
 

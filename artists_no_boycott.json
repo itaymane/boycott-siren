@@ -48,6 +48,78 @@
   ]
  },
  {
+  "id": 42,
+  "name": "Enter Shikari",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Enter_Shikari_%E2%80%93_Elbriot_2015_03.jpg/330px-Enter_Shikari_%E2%80%93_Elbriot_2015_03.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Enter Shikari have repeatedly spoken out for Palestinians: they signed an open letter calling for a ceasefire in Gaza, and at Reading Festival 2025 used their set to call the situation in Gaza 'not a tragedy' but 'a war crime'. The band has not signed a boycott pledge, refused to perform in Israel, or removed its music from Israel (as of December 2026).",
+  "sources": [
+   {
+    "name": "No Music for Genocide",
+    "url": "https://nomusicforgenocide.org/"
+   },
+   {
+    "name": "Wikipedia - No Music for Genocide",
+    "url": "https://en.wikipedia.org/wiki/No_Music_For_Genocide"
+   },
+   {
+    "name": "Haaretz",
+    "url": "https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000"
+   },
+   {
+    "name": "NPR",
+    "url": "https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott"
+   },
+   {
+    "name": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/"
+   },
+   {
+    "name": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163"
+   },
+   {
+    "name": "The National",
+    "url": "https://www.thenational.scot/news/25480882.400-artists-ban-music-streaming-platforms-israel/"
+   },
+   {
+    "name": "NME",
+    "url": "https://www.nme.com/news/music/enter-shikari-address-atrocity-in-gaza-during-reading-festival-set-this-is-not-a-tragedy-it-is-a-war-crime-3886860"
+   },
+   {
+    "name": "Louder",
+    "url": "https://www.loudersound.com/news/architects-enter-shikari-king-gizzard-and-the-lizard-wizard-ceasefire-in-gaza-bob-vylan-call-idles-sleaford-mods-cowards"
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "name": "Lupe Fiasco",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Lupe_Fiasco_%28cropped%29.jpg/330px-Lupe_Fiasco_%28cropped%29.jpg",
+  "category": "musician",
+  "stance": "NO_BOYCOTT",
+  "statement": "Lupe Fiasco is a longtime public supporter of the Palestinians who has carried the Palestinian flag at his concerts and condemned Israeli actions in the West Bank and Gaza. He has not signed a boycott pledge, refused to perform in Israel, or removed his music from Israel (as of December 2026).",
+  "sources": [
+   {
+    "name": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/rage-against-the-machine-serj-tankian-roger-waters-sign-open-letter-artists-boycott-israel-1175281/"
+   },
+   {
+    "name": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/israel-boycott-artists-open-letter-palestine-9579426/"
+   },
+   {
+    "name": "Jerusalem Post",
+    "url": "https://www.jpost.com/Diaspora/Rapper-Lupe-Fiasco-allegedly-ending-music-career-after-antisemitism-controversy-475311"
+   }
+  ]
+ },
+ {
   "id": 268,
   "name": "Dave Matthews Band",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Dave_Matthews_Band_-_Band_Shot_Melbourne_2005.jpg/330px-Dave_Matthews_Band_-_Band_Shot_Melbourne_2005.jpg",
