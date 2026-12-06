@@ -245,8 +245,8 @@
   "25": {
    "name": "Kneecap",
    "slug": "kneecap",
-   "hash": "aff7506332eb",
-   "modified": "2026-11-30",
+   "hash": "887a8efc38fd",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
     "statement": "d22b4764e3f6",
@@ -256,8 +256,8 @@
   "26": {
    "name": "Wednesday",
    "slug": "wednesday",
-   "hash": "1a20577c6226",
-   "modified": "2026-11-26",
+   "hash": "83d30b489d95",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
     "statement": "d60df402bd0a",
@@ -333,8 +333,8 @@
   "33": {
    "name": "Caribou",
    "slug": "caribou",
-   "hash": "c829d47555f2",
-   "modified": "2026-11-26",
+   "hash": "1c4b9daebbdb",
+   "modified": "2026-12-06",
    "f": {
     "stance": "9a620137572c",
     "statement": "113da4debb88",
