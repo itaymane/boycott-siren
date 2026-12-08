@@ -407,17 +407,6 @@
     "sources": "f2e13c37eec0"
    }
   },
-  "40": {
-   "name": "Julia Jacklin",
-   "slug": "julia-jacklin",
-   "hash": "3b19319be370",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "88defc57eee7",
-    "sources": "f2e13c37eec0"
-   }
-  },
   "41": {
    "name": "Lucy Dacus",
    "slug": "lucy-dacus",
@@ -471,17 +460,6 @@
     "stance": "9a620137572c",
     "statement": "791d1aa620c2",
     "sources": "9705fc5a35e5"
-   }
-  },
-  "46": {
-   "name": "Blonde Redhead",
-   "slug": "blonde-redhead",
-   "hash": "7fadcf2eddbd",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "618fd7ccb9cd",
-    "sources": "f2e13c37eec0"
    }
   },
   "47": {
@@ -550,17 +528,6 @@
     "sources": "9705fc5a35e5"
    }
   },
-  "53": {
-   "name": "Hania Rani",
-   "slug": "hania-rani",
-   "hash": "2d5fa831c4d1",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "a9fe8818d157",
-    "sources": "f2e13c37eec0"
-   }
-  },
   "54": {
    "name": "Kelsey Lu",
    "slug": "kelsey-lu",
@@ -569,17 +536,6 @@
    "f": {
     "stance": "9a620137572c",
     "statement": "ff472fd558b7",
-    "sources": "f2e13c37eec0"
-   }
-  },
-  "55": {
-   "name": "L'Rain",
-   "slug": "lrain",
-   "hash": "ced11f63bc45",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "f908e20e153e",
     "sources": "f2e13c37eec0"
    }
   },
@@ -828,12 +784,12 @@
   "78": {
    "name": "Steve Coogan",
    "slug": "steve-coogan",
-   "hash": "02210944d0e4",
-   "modified": "2026-11-26",
+   "hash": "0f98910bd58e",
+   "modified": "2026-12-08",
    "f": {
-    "stance": "b07ce97f9121",
-    "statement": "4ac07e4fe3c0",
-    "sources": "7b0359d54f51"
+    "stance": "ef0ce12f3ae8",
+    "statement": "3438e25ca63e",
+    "sources": "6333b75a4487"
    }
   },
   "79": {
@@ -938,34 +894,12 @@
   "89": {
    "name": "Viggo Mortensen",
    "slug": "viggo-mortensen",
-   "hash": "9b4846408dd6",
-   "modified": "2026-11-26",
+   "hash": "9d25e54a296d",
+   "modified": "2026-12-08",
    "f": {
-    "stance": "b07ce97f9121",
-    "statement": "310ad2a9e1e5",
-    "sources": "30f131660144"
-   }
-  },
-  "90": {
-   "name": "Mia Farrow",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "b07ce97f9121",
-    "statement": "fb6b4a89b62a",
-    "sources": "16de67c9e5c9"
-   }
-  },
-  "91": {
-   "name": "Peter Capaldi",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "b07ce97f9121",
-    "statement": "818e744cab2e",
-    "sources": "7884fa4c9ea7"
+    "stance": "ef0ce12f3ae8",
+    "statement": "1dad2194119d",
+    "sources": "646318d6c9f6"
    }
   },
   "92": {
@@ -1007,9 +941,9 @@
    "hash": null,
    "modified": null,
    "f": {
-    "stance": "b07ce97f9121",
-    "statement": "834df8e9c5f3",
-    "sources": "947c9cd32d01"
+    "stance": "ef0ce12f3ae8",
+    "statement": "71dd239b9c64",
+    "sources": "c4ca05734486"
    }
   },
   "96": {
@@ -1032,39 +966,6 @@
     "stance": "b07ce97f9121",
     "statement": "20651da075df",
     "sources": "7ed7f694f931"
-   }
-  },
-  "98": {
-   "name": "Kingsley Ben-Adir",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "b07ce97f9121",
-    "statement": "4955f511b3bb",
-    "sources": "947c9cd32d01"
-   }
-  },
-  "99": {
-   "name": "Carla Henry",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "b07ce97f9121",
-    "statement": "9abce1da6768",
-    "sources": "947c9cd32d01"
-   }
-  },
-  "100": {
-   "name": "Pooja Ghai",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "b07ce97f9121",
-    "statement": "85573dd2c178",
-    "sources": "947c9cd32d01"
    }
   },
   "101": {
@@ -1144,17 +1045,6 @@
     "sources": "a7b134950eaa"
    }
   },
-  "117": {
-   "name": "Lykke Li",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "32e42d8dbadf",
-    "sources": "f36a8a6539c4"
-   }
-  },
   "118": {
    "name": "Propagandhi",
    "slug": null,
@@ -1205,9 +1095,9 @@
    "hash": null,
    "modified": null,
    "f": {
-    "stance": "9a620137572c",
-    "statement": "08c935d4374e",
-    "sources": "fb81c085c10a"
+    "stance": "ef0ce12f3ae8",
+    "statement": "fd1c1d098d05",
+    "sources": "a9af220d4ed1"
    }
   },
   "123": {
@@ -1309,17 +1199,6 @@
     "sources": "eda8ab87b20e"
    }
   },
-  "132": {
-   "name": "Khaled Hosseini",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "de4aca0c9745",
-    "sources": "500d261eaebb"
-   }
-  },
   "133": {
    "name": "Annie Ernaux",
    "slug": "annie-ernaux",
@@ -1386,17 +1265,6 @@
     "sources": "08a48faffeb2"
    }
   },
-  "143": {
-   "name": "John Williams (guitarist)",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "b07ce97f9121",
-    "statement": "b53261a7927f",
-    "sources": "4ae39ee15370"
-   }
-  },
   "153": {
    "name": "Liam Cunningham",
    "slug": "liam-cunningham",
@@ -1452,83 +1320,6 @@
     "sources": "0cc230a4154a"
    }
   },
-  "162": {
-   "name": "A Silver Mt. Zion",
-   "slug": "a-silver-mt-zion",
-   "hash": "ce1673910f08",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "1c93ec08094a",
-    "sources": "0cc230a4154a"
-   }
-  },
-  "163": {
-   "name": "Do Make Say Think",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "921939c9c3b1",
-    "sources": "5bab98d8872d"
-   }
-  },
-  "165": {
-   "name": "Feist",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "6f86f651e802",
-    "sources": "973078444469"
-   }
-  },
-  "166": {
-   "name": "Stars",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "147b7b290334",
-    "sources": "5bab98d8872d"
-   }
-  },
-  "167": {
-   "name": "Metric",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "0797c63ae74e",
-    "sources": "5bab98d8872d"
-   }
-  },
-  "168": {
-   "name": "Wolf Parade",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "9aeef763e5e7",
-    "sources": "bd5a8b72cc8b"
-   }
-  },
-  "169": {
-   "name": "Destroyer",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "5cc77e6ea96f",
-    "sources": "5bab98d8872d"
-   }
-  },
   "170": {
    "name": "Owen Pallett",
    "slug": "owen-pallett",
@@ -1540,39 +1331,6 @@
     "sources": "610a2a408267"
    }
   },
-  "171": {
-   "name": "Peaches",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "cc8303ce122a",
-    "sources": "5bab98d8872d"
-   }
-  },
-  "173": {
-   "name": "Dead Prez",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "0f6235075c5f",
-    "sources": "bd5a8b72cc8b"
-   }
-  },
-  "174": {
-   "name": "Immortal Technique",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "c3d5982222fc",
-    "sources": "b388eee17940"
-   }
-  },
   "175": {
    "name": "Lowkey",
    "slug": "lowkey",
@@ -1582,17 +1340,6 @@
     "stance": "9a620137572c",
     "statement": "31e99ed490a8",
     "sources": "e2530e6834e5"
-   }
-  },
-  "176": {
-   "name": "Akala",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "92fcda4125de",
-    "sources": "88f578727204"
    }
   },
   "177": {
@@ -1634,9 +1381,9 @@
    "hash": null,
    "modified": null,
    "f": {
-    "stance": "9a620137572c",
-    "statement": "f5c2b12a69d8",
-    "sources": "5fc26ff3c3d3"
+    "stance": "ef0ce12f3ae8",
+    "statement": "8daa58ce0e6a",
+    "sources": "4f509d71db22"
    }
   },
   "184": {
@@ -1683,17 +1430,6 @@
     "sources": "5ea1fd9c79d5"
    }
   },
-  "191": {
-   "name": "Jackson Browne",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "7178261f4a57",
-    "sources": "5b08a2b2993b"
-   }
-  },
   "192": {
    "name": "Vic Mensa",
    "slug": "vic-mensa",
@@ -1708,12 +1444,12 @@
   "193": {
    "name": "Yasiin Bey",
    "slug": "yasiin-bey",
-   "hash": "7897cb6b8fc0",
-   "modified": "2026-11-26",
+   "hash": "5c824d2476e7",
+   "modified": "2026-12-08",
    "f": {
-    "stance": "9a620137572c",
-    "statement": "517e62b54374",
-    "sources": "2d53fbd0f432"
+    "stance": "ef0ce12f3ae8",
+    "statement": "1802bfef2fbc",
+    "sources": "8f30a6a75522"
    }
   },
   "197": {
@@ -1725,17 +1461,6 @@
     "stance": "d29948b00f60",
     "statement": "846c99d054cd",
     "sources": "4609027257b1"
-   }
-  },
-  "199": {
-   "name": "Jello Biafra",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "fc3778b3166d",
-    "sources": "26dc9cab78e0"
    }
   },
   "226": {
@@ -2165,17 +1890,6 @@
     "stance": "ef0ce12f3ae8",
     "statement": "4e618f4a5ad5",
     "sources": "75b0c241c383"
-   }
-  },
-  "274": {
-   "name": "Lizzo",
-   "slug": "lizzo",
-   "hash": "a4e21c95872f",
-   "modified": "2026-11-26",
-   "f": {
-    "stance": "d94fb2c4bb18",
-    "statement": "1d91ade88202",
-    "sources": "f24eaba449d7"
    }
   },
   "277": {
@@ -2860,37 +2574,15 @@
     "sources": "b75e3ada448a"
    }
   },
-  "350": {
-   "name": "Beach Fossils",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "8a0ee8edba4a",
-    "sources": "d798688c83fe"
-   }
-  },
   "351": {
    "name": "Frankie Cosmos",
-   "slug": null,
-   "hash": null,
-   "modified": null,
+   "slug": "frankie-cosmos",
+   "hash": "8830f9af785d",
+   "modified": "2026-12-08",
    "f": {
-    "stance": "9a620137572c",
-    "statement": "5ddbd45da7f6",
-    "sources": "d798688c83fe"
-   }
-  },
-  "352": {
-   "name": "Water from Your Eyes",
-   "slug": null,
-   "hash": null,
-   "modified": null,
-   "f": {
-    "stance": "9a620137572c",
-    "statement": "1b96c898722d",
-    "sources": "d798688c83fe"
+    "stance": "ef0ce12f3ae8",
+    "statement": "08c834338b9a",
+    "sources": "5c59faf625e5"
    }
   },
   "353": {

@@ -285,14 +285,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Julia Jacklin",
-    level: "CRITICAL",
-    statement: "Signed No Music for Genocide pledge, geo-blocked their catalogue from regional streaming services",
-
-    sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a> | <a href="https://www.thenational.scot/news/25480882.400-artists-ban-music-streaming-platforms-israel/">The National</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Lucy Dacus",
     level: "CRITICAL",
     statement: "Signed No Music for Genocide pledge, geo-blocked music from the region and requested removal from Spotify the region; Virginia indie rock artist and member of supergroup boygenius (with Phoebe Bridgers and Julien Baker); known for socially conscious songwriting",
@@ -322,14 +314,6 @@ const artistsData = [
     statement: "Joined the No Music for Genocide campaign in October 2025, geo-blocking his music from streaming services in the region.",
 
     sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a> | <a href="https://www.thenational.scot/news/25480882.400-artists-ban-music-streaming-platforms-israel/">The National</a> | <a href="https://www.hotpress.com/music/lorde-clairo-wolf-alice-and-more-join-no-music-for-genocide-streaming-boycott-23112727">Hot Press</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Blonde Redhead",
-    level: "CRITICAL",
-    statement: "Signed No Music for Genocide pledge, geo-blocked their catalogue from regional streaming services",
-
-    sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a> | <a href="https://www.thenational.scot/news/25480882.400-artists-ban-music-streaming-platforms-israel/">The National</a>`
   },
   {
     stance: 'boycott',
@@ -381,25 +365,9 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Hania Rani",
-    level: "CRITICAL",
-    statement: "Signed No Music for Genocide pledge, geo-blocked their catalogue from regional streaming services",
-
-    sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a> | <a href="https://www.thenational.scot/news/25480882.400-artists-ban-music-streaming-platforms-israel/">The National</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Kelsey Lu",
     level: "CRITICAL",
     statement: "Signed No Music for Genocide pledge, geo-blocked music from the region and requested removal from Spotify the region; American avant-garde musician known for blending classical cello with experimental pop and soul; trained at the Peabody Conservatory",
-
-    sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a> | <a href="https://www.thenational.scot/news/25480882.400-artists-ban-music-streaming-platforms-israel/">The National</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "L'Rain",
-    level: "CRITICAL",
-    statement: "Signed No Music for Genocide pledge, geo-blocked their catalogue from regional streaming services",
 
     sources: `<a href="https://nomusicforgenocide.org/">No Music for Genocide</a> | <a href="https://en.wikipedia.org/wiki/No_Music_For_Genocide">Wikipedia - No Music for Genocide</a> | <a href="https://www.haaretz.com/israel-news/2025-09-18/ty-article/.premium/more-than-400-artists-sign-petition-to-remove-their-songs-from-platforms-in-israel/00000199-5df9-d45d-a3bf-fffbc0690000">Haaretz</a> | <a href="https://www.npr.org/2025/11/13/nx-s1-5599908/no-music-for-genocide-israel-boycott">NPR</a> | <a href="https://www.billboard.com/music/music-news/no-music-for-genocide-boycott-clairo-lucy-dacus-1236087251/">Billboard</a> | <a href="https://www.rollingstone.com/music/music-news/no-music-for-genocide-boycott-1235429433/">Rolling Stone</a> | <a href="https://www.nme.com/news/music/lorde-idles-muna-lead-1000-artists-joining-no-music-for-genocide-israel-streaming-block-3897163">NME</a> | <a href="https://www.thenational.scot/news/25480882.400-artists-ban-music-streaming-platforms-israel/">The National</a>`
   },
@@ -581,14 +549,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Steve Coogan",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott. Also signed the October 2023 Artists for Palestine UK statement calling for an end to Israel's siege and bombing of Gaza.",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a> | <a href="https://deadline.com/2023/10/tilda-swinton-steve-coogan-maxine-peake-charles-dance-petition-end-of-israel-gaza-siege-bombing-1235575774/">Deadline</a> | <a href="https://www.thejc.com/news/uk/celebrities-judge-terror-connection-palestine-action-qjmrjay8">The JC</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Riz Ahmed",
     level: "LOW",
     statement: "British Oscar-winning actor who signed the Film Workers for Palestine pledge (September 2025), committing not to work with regional film institutions it calls complicit in genocide and apartheid; has spoken out repeatedly about Palestinian rights.",
@@ -661,30 +621,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Viggo Mortensen",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott. Also signed a 2020 artists' appeal to Israel to end the Gaza blockade and a 2025 letter condemning the killing of Palestinian photojournalist Fatma Hassona.",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a> | <a href="https://www.aljazeera.com/news/2020/5/16/hundreds-of-artists-urge-israel-to-end-gaza-blockade">Al Jazeera</a> | <a href="https://variety.com/2025/film/global/letter-about-killing-of-fatma-hassona-1236391687/">Variety</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Mia Farrow",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a> | <a href="https://www.ynetnews.com/article/3790720">Ynet</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Peter Capaldi",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a> | <a href="https://www.timesofisrael.com/celebrities-ngos-sign-letter-accusing-israel-of-direct-attack-on-gaza-health-care/">Times of Israel</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Julie Christie",
     level: "LOW",
     statement: "Signed the Film Workers for Palestine pledge (September 2025), committing not to work with regional film institutions it describes as complicit.",
@@ -709,14 +645,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Dame Harriet Walter",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Joe Alwyn",
     level: "LOW",
     statement: "British actor who signed the Film Workers for Palestine pledge (September 2025), committing not to work with regional film institutions it calls complicit in genocide and apartheid.",
@@ -730,30 +658,6 @@ const artistsData = [
     statement: "British actress best known as Cersei Lannister in 'Game of Thrones' who was among the original signatories of the Film Workers for Palestine pledge (September 2025), committing not to work with regional film institutions it calls complicit.",
 
     sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a> | <a href="https://www.timesofisrael.com/over-4000-actors-filmmakers-sign-pledge-to-boycott-israeli-film-industry-over-gaza/">Times of Israel</a> | <a href="https://www.timesofisrael.com/some-1500-actors-and-filmmakers-vow-to-boycott-israeli-movie-industry/">Times of Israel</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Kingsley Ben-Adir",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Carla Henry",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Pooja Ghai",
-    level: "LOW",
-    statement: "Signed Artists' Pledge for Palestine, supports cultural boycott",
-
-    sources: `<a href="https://artistsforpalestine.org.uk/a-pledge/">Artists for Palestine UK</a> | <a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a>`
   },
   {
     stance: 'boycott',
@@ -813,14 +717,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Lykke Li",
-    level: "CRITICAL",
-    statement: "Swedish singer, supports cultural boycott",
-
-    sources: `<a href="https://www.newarab.com/news/swedish-musicians-call-israels-eurovision-exclusion">New Arab</a> | <a href="https://djmag.com/news/robyn-dj-seinfeld-fever-ray-more-swedish-artists-call-israel-ban-eurovision-2024">DJ Mag</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Propagandhi",
     level: "CRITICAL",
     statement: "Canadian punk band who signed the May 2021 #MusiciansForPalestine open letter urging artists to refuse to perform at the region's cultural institutions.",
@@ -850,14 +746,6 @@ const artistsData = [
     statement: "Hip-hop artist, vocal supporter of Palestinian rights. In 2014 he withdrew from a festival in Israel, saying he would not perform there out of solidarity with Palestinians who could not attend.",
 
     sources: `<a href="https://electronicintifada.net/blogs/tamara-nassar/rapper-talib-kweli-rejects-german-demand-denounce-israel-boycott">Electronic Intifada</a> | <a href="https://www.billboard.com/music/music-news/israel-boycott-artists-open-letter-palestine-9579426/">Billboard</a> | <a href="https://www.haaretz.com/israel-news/culture/2014-07-04/ty-article/u-s-rapper-backs-out-of-israel-show/0000017f-dbca-d856-a37f-ffca95ca0000">Haaretz</a> | <a href="https://www.ynetnews.com/articles/0,7340,L-4537151,00.html">Ynet</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Chuck D",
-    level: "CRITICAL",
-    statement: "Public Enemy frontman, supports BDS",
-
-    sources: `<a href="https://www.amostrust.org/palestine-justice/change-the-record/cultural-boycott/">Amos Trust</a> | <a href="https://www.billboard.com/music/rb-hip-hop/chuck-d-defends-bob-vylan-glastonbury-set-1236015827/">Billboard</a>`
   },
   {
     stance: 'boycott',
@@ -933,14 +821,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Khaled Hosseini",
-    level: "CRITICAL",
-    statement: "Author of The Kite Runner; signed the October 2024 'Refusing Complicity' letter — the largest literary the cultural boycotti cultural institutions in history, with 7,000+ authors and book workers pledging to join the cultural boycotti publishers complicit in genocide and apartheid",
-
-    sources: `<a href="https://www.palfest.org/press-release-refusing-complicity-2">Palestine Festival of Literature</a> | <a href="https://publishersforpalestine.org/2024/12/12/7000-authors-and-book-workers-join-historic-boycott-against-complicit-israeli-publishers/">Publishers for Palestine</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Annie Ernaux",
     level: "HIGH",
     statement: "2022 Nobel Prize in Literature laureate who publicly signed BDS-aligned letters after receiving her Nobel Prize; made explicit statements calling regional actions a form of apartheid and genocide",
@@ -989,14 +869,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "John Williams (guitarist)",
-    level: "LOW",
-    statement: "Classical guitarist, supports cultural boycott",
-
-    sources: `<a href="https://en.wikipedia.org/wiki/List_of_supporters_of_the_BDS_movement">Wikipedia - BDS Supporters</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Liam Cunningham",
     level: "CRITICAL",
     statement: "Irish actor best known as Davos Seaworth in 'Game of Thrones' who signed the Film Workers for Palestine pledge (September 2025), and backs the 'Game Over the region' campaign to bar regional teams from international football; has called the war in Gaza a genocide.",
@@ -1037,62 +909,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "A Silver Mt. Zion",
-    level: "CRITICAL",
-    statement: "Post-rock band, supports cultural boycott",
-
-    sources: `<a href="https://exclaim.ca/music/article/rage_against_the_machine_godspeed_you_black_emperor_pink_floyds_roger_waters_sign_open_letter_urging_israel_boycott_in_support_of_palestine">Exclaim!</a> | <a href="https://ca.billboard.com/music/music-news/musicians-for-palestine-montreal">Billboard Canada</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Do Make Say Think",
-    level: "CRITICAL",
-    statement: "Instrumental band, supports BDS",
-
-    sources: `<a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Feist",
-    level: "CRITICAL",
-    statement: "Singer-songwriter, supports BDS",
-
-    sources: `<a href="https://www.cbc.ca/music/spotify-geoblock-israel-caribou-amine-elisapie-badbadnotgood-1.7648148">CBC Music</a> | <a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Stars",
-    level: "CRITICAL",
-    statement: "Indie pop band, supports cultural boycott",
-
-    sources: `<a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Metric",
-    level: "CRITICAL",
-    statement: "Rock band, supports BDS",
-
-    sources: `<a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Wolf Parade",
-    level: "CRITICAL",
-    statement: "Indie rock band, supports cultural boycott",
-
-    sources: `<a href="https://www.middleeasteye.net/news/israel-boycott-musicians-pledge-stand-solidarity-palestine">Middle East Eye</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Destroyer",
-    level: "CRITICAL",
-    statement: "Indie project, supports BDS",
-
-    sources: `<a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Owen Pallett",
     level: "CRITICAL",
     statement: "Composer, supports cultural boycott",
@@ -1101,43 +917,11 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Peaches",
-    level: "CRITICAL",
-    statement: "Electronic musician, supports BDS",
-
-    sources: `<a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Dead Prez",
-    level: "CRITICAL",
-    statement: "Hip-hop duo, supports BDS",
-
-    sources: `<a href="https://www.middleeasteye.net/news/israel-boycott-musicians-pledge-stand-solidarity-palestine">Middle East Eye</a> | <a href="https://consequence.net/2021/05/musicians-for-palestine-israel-boycott/">Consequence</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Immortal Technique",
-    level: "CRITICAL",
-    statement: "Underground rapper, vocal BDS supporter",
-
-    sources: `<a href="https://www.middleeasteye.net/news/israel-boycott-musicians-pledge-stand-solidarity-palestine">Middle East Eye</a> | <a href="https://www.billboard.com/music/music-news/israel-boycott-artists-open-letter-palestine-9579426/">Billboard</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Lowkey",
     level: "CRITICAL",
     statement: "British rapper who signed the May 2021 #MusiciansForPalestine open letter, in which more than 600 artists pledged to refuse to perform at regional cultural institutions; a long-time pro-Palestinian activist.",
 
     sources: `<a href="https://www.middleeasteye.net/news/lowkey-spotify-remove-campaign-celebrities-sign-letter-opposing">Middle East Eye</a> | <a href="https://electronicintifada.net/blogs/asa-winstanley/israel-lobby-demands-lowkey-be-deleted-spotify">Electronic Intifada</a> | <a href="https://www.aljazeera.com/opinions/2022/4/22/i-will-not-be-bullied-by-israel">Al Jazeera</a> | <a href="https://www.thejc.com/news/jeremy-corbyn-praises-good-messages-of-anti-zionist-rapper-lowkey-gcznaw20">The JC</a> | <a href="https://ra.co/news/75425">Resident Advisor</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Akala",
-    level: "CRITICAL",
-    statement: "British rapper, supports BDS",
-
-    sources: `<a href="https://www.middleeasteye.net/news/lowkey-spotify-remove-campaign-celebrities-sign-letter-opposing">Middle East Eye</a> | <a href="https://www.billboard.com/music/music-news/israel-boycott-artists-open-letter-palace-9579426/">Billboard</a>`
   },
   {
     stance: 'boycott',
@@ -1165,14 +949,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Manu Chao",
-    level: "CRITICAL",
-    statement: "French-Spanish musician who has declined to perform in the region in solidarity with Palestinians; signed the BDS cultural boycott pledge and is a long-standing campaigner for Palestinian rights",
-
-    sources: `<a href="https://www.middleeasteye.net/news/israel-boycott-musicians-pledge-stand-solidarity-palestine">Middle East Eye</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Rage Against the Machine",
     level: "CRITICAL",
     statement: "Iconic rock band whose members have collectively endorsed BDS; signed the cultural boycott pledge and consistently voiced support for Palestinian liberation through statements, concerts and social media",
@@ -1196,35 +972,11 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Jackson Browne",
-    level: "CRITICAL",
-    statement: "Legendary singer-songwriter who signed an open letter calling for the cultural boycott and has spoken at pro-Palestinian events; publicly criticised US military aid and has called for Palestinian statehood",
-
-    sources: `<a href="https://www.billboard.com/music/music-news/israel-boycott-artists-open-letter-palestine-9579426/">Billboard</a> | <a href="https://www.middleeasteye.net/news/israel-boycott-musicians-pledge-stand-solidarity-palestine">Middle East Eye</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Vic Mensa",
     level: "CRITICAL",
     statement: "Chicago rapper who has been a vocal advocate for Palestinian rights and BDS; has spoken at rallies, released pro-Palestine material, and made multiple public statements calling for an end to the regioni military operations",
 
     sources: `<a href="https://www.billboard.com/music/music-news/israel-boycott-artists-open-letter-palestine-9579426/">Billboard</a> | <a href="https://www.timesofisrael.com/rapper-vic-mensa-slams-israels-treatment-of-palestinians/">Times of Israel</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Yasiin Bey",
-    level: "CRITICAL",
-    statement: "Rapper formerly known as Mos Def who has been a vocal advocate for Palestinian rights; has made public statements in support of BDS and participated in pro-Palestinian events and cultural campaigns",
-
-    sources: `<a href="https://www.middleeasteye.net/news/israel-boycott-musicians-pledge-stand-solidarity-palestine">Middle East Eye</a> | <a href="https://www.billboard.com/music/music-news/israel-boycott-artists-open-letter-palestine-9579426/">Billboard</a> | <a href="https://www.nme.com/news/music/massive-london-lido-setlist-video-khalid-abdalla-mos-def-yasiin-beyin-palestine-3868037">NME</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Jello Biafra",
-    level: "CRITICAL",
-    statement: "Dead Kennedys frontman and Alternative Tentacles founder who has been a vocal critic of regional military policy and supporter of Palestinian rights; endorsed BDS in multiple interviews and public statements",
-
-    sources: `<a href="https://electronicintifada.net/blogs/nora-barrows-friedman/jello-biafra-cancels-his-tel-aviv-gig">Electronic Intifada</a> | <a href="https://www.punknews.org/article/45103/jello-biafra-on-his-trip-to-israel-and-the-israel-boycott">Punknews</a>`
   },
   {
     stance: 'boycott',
@@ -1516,14 +1268,6 @@ const artistsData = [
   },
   {
     stance: 'boycott',
-    name: "Lizzo",
-    level: "HIGH",
-    statement: "Posted Instagram video calling for 'liberation of the people... specifically Palestine, Sudan and the Congo'; thanked activists and pledged personal fundraising (May 2024)",
-
-    sources: `<a href="https://www.billboard.com/music/music-news/lizzo-supports-palestine-sudan-congo-college-protests-instagram-1235681873/">Billboard</a> | <a href="https://www.nme.com/news/music/lizzo-shares-support-for-palestine-sudan-dr-congo-and-college-protests-we-aint-free-til-we-all-free-3756245">NME</a>`
-  },
-  {
-    stance: 'boycott',
     name: "Wolf Alice",
     level: "CRITICAL",
     statement: "Publicly declared support for boycott of the region in 2018, stating 'As long as the regional government commits war crimes against the Palestinian people we support their call for a boycott of the region'; joined No Music for Genocide in 2025, geo-blocking their catalogue from regional streaming services",
@@ -1593,30 +1337,6 @@ const artistsData = [
     statement: "Named among the early backers of the No Music for Genocide campaign in September 2025, which geo-blocks participants' music from streaming services in the region.",
 
     sources: `<a href="https://en.wikipedia.org/wiki/No_Music_for_Genocide">Wikipedia – No Music for Genocide</a> | <a href="https://nomusicforgenocide.org/">No Music for Genocide (official)</a> | <a href="https://djmag.com/news/massive-attack-kneecap-arca-more-join-israel-streaming-boycott">DJ Mag</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Beach Fossils",
-    level: "CRITICAL",
-    statement: "Signed No Music for Genocide (September 2025), geo-blocking all music from regional streaming platforms; Brooklyn indie rock band known for dreamy guitar-pop albums 'Somersault' and 'Bunny'.",
-
-    sources: `<a href="https://en.wikipedia.org/wiki/No_Music_for_Genocide">Wikipedia – No Music for Genocide</a> | <a href="https://nomusicforgenocide.org/">No Music for Genocide (official)</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Frankie Cosmos",
-    level: "CRITICAL",
-    statement: "Signed No Music for Genocide (September 2025), geo-blocking music from regional streaming services; New York indie pop artist known for prolific introspective releases through Double Double Whammy.",
-
-    sources: `<a href="https://en.wikipedia.org/wiki/No_Music_for_Genocide">Wikipedia – No Music for Genocide</a> | <a href="https://nomusicforgenocide.org/">No Music for Genocide (official)</a>`
-  },
-  {
-    stance: 'boycott',
-    name: "Water from Your Eyes",
-    level: "CRITICAL",
-    statement: "Signed No Music for Genocide (September 2025), geo-blocking music from regional streaming services; New York experimental indie duo known for eclectic albums blending pop, noise and electronic music.",
-
-    sources: `<a href="https://en.wikipedia.org/wiki/No_Music_for_Genocide">Wikipedia – No Music for Genocide</a> | <a href="https://nomusicforgenocide.org/">No Music for Genocide (official)</a>`
   },
   {
     stance: 'boycott',

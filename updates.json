@@ -1,5 +1,250 @@
 [
  {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 162,
+  "name": "A Silver Mt. Zion"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 176,
+  "name": "Akala"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 350,
+  "name": "Beach Fossils"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 46,
+  "name": "Blonde Redhead"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 99,
+  "name": "Carla Henry"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "updated",
+  "id": 122,
+  "name": "Chuck D",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "type": "updated",
+  "id": 95,
+  "name": "Dame Harriet Walter",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 173,
+  "name": "Dead Prez"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 169,
+  "name": "Destroyer"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 163,
+  "name": "Do Make Say Think"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 165,
+  "name": "Feist"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "updated",
+  "id": 351,
+  "name": "Frankie Cosmos",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 53,
+  "name": "Hania Rani"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 174,
+  "name": "Immortal Technique"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 191,
+  "name": "Jackson Browne"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 199,
+  "name": "Jello Biafra"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 143,
+  "name": "John Williams (guitarist)"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 40,
+  "name": "Julia Jacklin"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 132,
+  "name": "Khaled Hosseini"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 98,
+  "name": "Kingsley Ben-Adir"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 55,
+  "name": "L'Rain"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 274,
+  "name": "Lizzo"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 117,
+  "name": "Lykke Li"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "updated",
+  "id": 183,
+  "name": "Manu Chao",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 167,
+  "name": "Metric"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 90,
+  "name": "Mia Farrow"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 171,
+  "name": "Peaches"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 91,
+  "name": "Peter Capaldi"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 100,
+  "name": "Pooja Ghai"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 166,
+  "name": "Stars"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "updated",
+  "id": 78,
+  "name": "Steve Coogan",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "type": "updated",
+  "id": 89,
+  "name": "Viggo Mortensen",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 352,
+  "name": "Water from Your Eyes"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "removed",
+  "id": 168,
+  "name": "Wolf Parade"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "updated",
+  "id": 193,
+  "name": "Yasiin Bey",
+  "changes": [
+   "stance",
+   "statement",
+   "sources"
+  ]
+ },
+ {
   "date": "2026-12-06",
   "type": "updated",
   "id": 240,

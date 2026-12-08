@@ -7,3 +7,37 @@
 /privacy.html            /privacy         301
 /terms.html              /terms           301
 /he/index.html           /he/             301
+
+# Artist pages taken down after the source audit (data kept in artists_hidden.json / artists_no_boycott.json).
+/artist/beoga/   /artist/   301
+/artist/beoga   /artist/   301
+/artist/blonde-redhead/   /artist/   301
+/artist/blonde-redhead   /artist/   301
+/artist/finneas/   /artist/   301
+/artist/finneas   /artist/   301
+/artist/hania-rani/   /artist/   301
+/artist/hania-rani   /artist/   301
+/artist/julia-jacklin/   /artist/   301
+/artist/julia-jacklin   /artist/   301
+/artist/lizzo/   /artist/   301
+/artist/lizzo   /artist/   301
+/artist/lrain/   /artist/   301
+/artist/lrain   /artist/   301
+/artist/penelope-cruz/   /artist/   301
+/artist/penelope-cruz   /artist/   301
+/he/artist/beoga/   /he/artist/   301
+/he/artist/beoga   /he/artist/   301
+/he/artist/blonde-redhead/   /he/artist/   301
+/he/artist/blonde-redhead   /he/artist/   301
+/he/artist/finneas/   /he/artist/   301
+/he/artist/finneas   /he/artist/   301
+/he/artist/hania-rani/   /he/artist/   301
+/he/artist/hania-rani   /he/artist/   301
+/he/artist/julia-jacklin/   /he/artist/   301
+/he/artist/julia-jacklin   /he/artist/   301
+/he/artist/lizzo/   /he/artist/   301
+/he/artist/lizzo   /he/artist/   301
+/he/artist/lrain/   /he/artist/   301
+/he/artist/lrain   /he/artist/   301
+/he/artist/penelope-cruz/   /he/artist/   301
+/he/artist/penelope-cruz   /he/artist/   301
