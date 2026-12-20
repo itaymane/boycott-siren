@@ -724,7 +724,7 @@ ${fullLines.join('\n')}
 const STATIC = [
   ['/', 'weekly', '1.0'], ['/he/', 'weekly', '0.9'], ['/artist/', 'weekly', '0.9'], ['/updates/', 'weekly', '0.8'],
   ['/about', 'monthly', '0.7'], ['/extension', 'monthly', '0.8'], ['/sources', 'monthly', '0.6'],
-  ['/how-it-works', 'monthly', '0.6'], ['/privacy', 'yearly', '0.3'], ['/terms', 'yearly', '0.3']
+  ['/how-it-works', 'monthly', '0.6']  // /privacy and /terms are noindex, so they stay out of the sitemap
 ];
 const pageDates = Object.values(manifest.artists).map(m => m.modified).filter(Boolean);
 const lastmodAll = [...pageDates, byDate.length ? byDate[0].date : ''].sort().pop() || TODAY;

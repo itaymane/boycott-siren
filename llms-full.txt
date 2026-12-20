@@ -1,6 +1,6 @@
 # ArtSiren: all artist profiles
 
-> 241 artists with at least 2 established news sources, with their documented stance on the cultural boycott of Israel. Generated 2026-12-08. Each line links to the artist's profile page, which lists every source URL. Stances: Cultural Boycott, Stance Unclear, Welcomes All (see https://artsiren.co/llms.txt).
+> 241 artists with at least 2 established news sources, with their documented stance on the cultural boycott of Israel. Generated 2026-12-20. Each line links to the artist's profile page, which lists every source URL. Stances: Cultural Boycott, Stance Unclear, Welcomes All (see https://artsiren.co/llms.txt).
 
 - [Adam McKay](https://artsiren.co/artist/adam-mckay/): Cultural Boycott. Signed the Film Workers for Palestine pledge (September 2025), committing to boycott Israeli film institutions 'implicated in genocide and apartheid against the Palestinian people'; director of The Big Short, Don't Look Up and Vice. (Sources: Rolling Stone, NPR, Deadline)
 - [Aimee Lou Wood](https://artsiren.co/artist/aimee-lou-wood/): Cultural Boycott. Signed the Film Workers for Palestine pledge (September 2025) as a notable initial signatory, refusing to work with Israeli film institutions complicit in genocide; English actress known for Sex Education and The White Lotus. (Sources: TheWrap, Screen Daily)
