@@ -749,14 +749,21 @@ sm.push('</urlset>', '');
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sm.join('\n'));
 
 // ── index.html: static name links + modal profile map ────────────────────────
-const byName = new Map(qualifying.map(a => [a.name, slugs.get(a.id)]));
-let relinked = 0;
-indexHtml = indexHtml.replace(/<a href="(\/\?q=[^"]*|\/artist\/[^"]*\/)">([^<]+)<\/a>/g, (m, href, label) => {
-  const s = byName.get(label.replace(/&amp;/g, '&'));
-  const nh = s ? `/artist/${s}/` : '/?q=' + encodeURIComponent(label).replace(/%20/g, '+');
-  if (nh !== href) relinked++;
-  return `<a href="${nh}">${label}</a>`;
-});
+// The crawlable name list is rebuilt from the site database on every run, so hidden
+// and no-boycott artists never linger in it. Artists without a page link to
+// /?artist=<name>, which opens their modal.
+const escHtml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const staticLinks = SITE_DB.slice()
+  .sort((x, y) => x.name.localeCompare(y.name, 'en', { sensitivity: 'base' }))
+  .map(a => {
+    const s = qualifying.includes(a) ? slugs.get(a.id) : null;
+    const href = s ? `/artist/${s}/` : '/?artist=' + encodeURIComponent(a.name);
+    return `<a href="${href}">${escHtml(a.name)}</a>`;
+  });
+const staticRe = /(<h2[^>]*>Artists in this database<\/h2>\s*<p[^>]*>)[\s\S]*?(<\/p>\s*<\/section>)/;
+if (!staticRe.test(indexHtml)) throw new Error('static artist list not found in index.html');
+indexHtml = indexHtml.replace(staticRe, (m, open, close) => open + staticLinks.join('\n') + close);
+const relinked = staticLinks.length;
 const mapJs = '/*ARTIST_PAGES*/const ARTIST_PAGES = ' + JSON.stringify(Object.fromEntries(qualifying.map(a => [a.id, slugs.get(a.id)]))) + ';/*END_ARTIST_PAGES*/';
 if (/\/\*ARTIST_PAGES\*\/[\s\S]*?\/\*END_ARTIST_PAGES\*\//.test(indexHtml)) {
   indexHtml = indexHtml.replace(/\/\*ARTIST_PAGES\*\/[\s\S]*?\/\*END_ARTIST_PAGES\*\//, () => mapJs);
@@ -766,6 +773,6 @@ if (/\/\*ARTIST_PAGES\*\/[\s\S]*?\/\*END_ARTIST_PAGES\*\//.test(indexHtml)) {
 fs.writeFileSync(indexPath, indexHtml);
 
 console.log(`artist pages: ${qualifying.length} written, ${DB.length - qualifying.length} skipped (<${MIN} approved sources), ${removed} stale removed`);
-console.log(`sitemap.xml: ${STATIC.length + qualifying.length + heCount} URLs; index.html static links changed: ${relinked}`);
+console.log(`sitemap.xml: ${STATIC.length + qualifying.length + heCount} URLs; index.html static artist links: ${relinked}`);
 console.log(`hebrew pages: ${heReady.size} written` + (heMissing.length ? `; NO TRANSLATION (add to he_translations.json): ${heMissing.join(', ')}` : '') + (heStale.length ? `; STALE, English changed since translation (re-translate): ${heStale.join(', ')}` : ''));
 console.log(`updates.json: ${updates.length} entries (${newUpdates} new this run); llms.txt + llms-full.txt written`);
